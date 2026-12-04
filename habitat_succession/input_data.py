@@ -304,6 +304,35 @@ SCENARIOS: Dict[str, dict] = {
              "order": 1, "plots": [1], "intensity": 0.95},
         ],
     },
+
+    # ------------------------------------------------------------------
+    # S10 从空地重演一次受扰后的演替：极低覆盖/土壤、各物种残留种子库，
+    # 第 2 年对中央地块一次短期扰动。24 年里样带依次点亮全部五个阶段
+    # （0 先锋草甸 → 4 成熟阔叶林），用于核对阶段前置条件与色块预期。
+    # ------------------------------------------------------------------
+    "s10_bare_ground_recovery": {
+        "name": "S10 空地受扰后重演（全阶段色块）",
+        "seed": 4242,
+        "years": 24,
+        "dispersal_radius": 1,
+        "plots": [
+            {"pid": i, "stage": 0, "cover": 0.06, "soil": 8.0,
+             "years_undisturbed": 0, "established": [],
+             "seedbank": {"forb": 14, "grass": 10, "shrub": 8,
+                          "pioneer_tree": 6, "climax_tree": 6}}
+            for i in range(3)
+        ],
+        "events": [
+            {"year": 2, "kind": "disturbance", "when": "pre_seed",
+             "order": 1, "plots": [1], "intensity": 0.7},
+        ],
+        # 可执行检查的预期：冬季休眠末各地块首次抵达各阶段的年份
+        "expected_first_stage_year": {
+            # pid: {stage: 首次抵达年份}
+            0: {1: 5, 2: 10, 3: 15},
+            2: {1: 5, 2: 10, 3: 15, 4: 20},
+        },
+    },
 }
 
 

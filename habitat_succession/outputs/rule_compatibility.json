@@ -1,0 +1,2229 @@
+{
+  "rule_fingerprint": "ce772b8601fc0077",
+  "rule_graph": {
+    "stages": [
+      "弃耕地先锋草甸",
+      "多年生草地",
+      "灌丛",
+      "先锋乔木林",
+      "成熟阔叶林"
+    ],
+    "stage_colors": [
+      "#d9c26a",
+      "#8fbf5f",
+      "#4f9a41",
+      "#2f6b3a",
+      "#163f24"
+    ],
+    "edges": [
+      {
+        "src": 0,
+        "dst": 1,
+        "kind": "promotion",
+        "src_name": "弃耕地先锋草甸",
+        "dst_name": "多年生草地",
+        "trigger": "秋末结算晋级：弃耕地先锋草甸 → 多年生草地（每次最多 +1）",
+        "requires": {
+          "established_pool": "grass",
+          "soil_min": 25.0,
+          "cover_min": 0.45,
+          "quiet_years_min": 1
+        },
+        "recovery_via": []
+      },
+      {
+        "src": 1,
+        "dst": 2,
+        "kind": "promotion",
+        "src_name": "多年生草地",
+        "dst_name": "灌丛",
+        "trigger": "秋末结算晋级：多年生草地 → 灌丛（每次最多 +1）",
+        "requires": {
+          "established_pool": "shrub",
+          "soil_min": 45.0,
+          "cover_min": 0.55,
+          "quiet_years_min": 2
+        },
+        "recovery_via": []
+      },
+      {
+        "src": 2,
+        "dst": 3,
+        "kind": "promotion",
+        "src_name": "灌丛",
+        "dst_name": "先锋乔木林",
+        "trigger": "秋末结算晋级：灌丛 → 先锋乔木林（每次最多 +1）",
+        "requires": {
+          "established_pool": "pioneer_tree",
+          "soil_min": 65.0,
+          "cover_min": 0.65,
+          "quiet_years_min": 3
+        },
+        "recovery_via": []
+      },
+      {
+        "src": 3,
+        "dst": 4,
+        "kind": "promotion",
+        "src_name": "先锋乔木林",
+        "dst_name": "成熟阔叶林",
+        "trigger": "秋末结算晋级：先锋乔木林 → 成熟阔叶林（每次最多 +1）",
+        "requires": {
+          "established_pool": "climax_tree",
+          "soil_min": 85.0,
+          "cover_min": 0.75,
+          "quiet_years_min": 4
+        },
+        "recovery_via": []
+      },
+      {
+        "src": 1,
+        "dst": 0,
+        "kind": "rollback",
+        "src_name": "多年生草地",
+        "dst_name": "弃耕地先锋草甸",
+        "trigger": "重扰动使土壤低于 多年生草地 维持门槛 22.5，且该阶段由当年晋级获得",
+        "requires": {
+          "promoted_this_year": true,
+          "soil_below": 22.5,
+          "fallow": false
+        },
+        "recovery_via": [
+          "quiet_years",
+          "summer_growth",
+          "seed_rain",
+          "germination"
+        ]
+      },
+      {
+        "src": 2,
+        "dst": 1,
+        "kind": "rollback",
+        "src_name": "灌丛",
+        "dst_name": "多年生草地",
+        "trigger": "重扰动使土壤低于 灌丛 维持门槛 40.5，且该阶段由当年晋级获得",
+        "requires": {
+          "promoted_this_year": true,
+          "soil_below": 40.5,
+          "fallow": false
+        },
+        "recovery_via": [
+          "quiet_years",
+          "summer_growth",
+          "seed_rain",
+          "germination"
+        ]
+      },
+      {
+        "src": 3,
+        "dst": 2,
+        "kind": "rollback",
+        "src_name": "先锋乔木林",
+        "dst_name": "灌丛",
+        "trigger": "重扰动使土壤低于 先锋乔木林 维持门槛 58.5，且该阶段由当年晋级获得",
+        "requires": {
+          "promoted_this_year": true,
+          "soil_below": 58.5,
+          "fallow": false
+        },
+        "recovery_via": [
+          "quiet_years",
+          "summer_growth",
+          "seed_rain",
+          "germination"
+        ]
+      },
+      {
+        "src": 4,
+        "dst": 3,
+        "kind": "rollback",
+        "src_name": "成熟阔叶林",
+        "dst_name": "先锋乔木林",
+        "trigger": "重扰动使土壤低于 成熟阔叶林 维持门槛 76.5，且该阶段由当年晋级获得",
+        "requires": {
+          "promoted_this_year": true,
+          "soil_below": 76.5,
+          "fallow": false
+        },
+        "recovery_via": [
+          "quiet_years",
+          "summer_growth",
+          "seed_rain",
+          "germination"
+        ]
+      },
+      {
+        "src": 0,
+        "dst": 0,
+        "kind": "fallow_block",
+        "src_name": "弃耕地先锋草甸",
+        "dst_name": "弃耕地先锋草甸",
+        "trigger": "休耕区内扰动无效，阶段与条件保持",
+        "requires": {
+          "fallow": true
+        },
+        "recovery_via": []
+      }
+    ]
+  },
+  "unreachable_stages_rule_level": [],
+  "disturbance_gated_cycles": [
+    {
+      "stages": [
+        0,
+        1
+      ],
+      "loop": [
+        "弃耕地先锋草甸",
+        "多年生草地"
+      ],
+      "gated_by": "重扰动使土壤低于 多年生草地 维持门槛 22.5，且该阶段由当年晋级获得",
+      "recovery_via": [
+        "quiet_years",
+        "summer_growth",
+        "seed_rain",
+        "germination"
+      ],
+      "quiet_promotion_path_exists": true
+    },
+    {
+      "stages": [
+        1,
+        2
+      ],
+      "loop": [
+        "多年生草地",
+        "灌丛"
+      ],
+      "gated_by": "重扰动使土壤低于 灌丛 维持门槛 40.5，且该阶段由当年晋级获得",
+      "recovery_via": [
+        "quiet_years",
+        "summer_growth",
+        "seed_rain",
+        "germination"
+      ],
+      "quiet_promotion_path_exists": true
+    },
+    {
+      "stages": [
+        2,
+        3
+      ],
+      "loop": [
+        "灌丛",
+        "先锋乔木林"
+      ],
+      "gated_by": "重扰动使土壤低于 先锋乔木林 维持门槛 58.5，且该阶段由当年晋级获得",
+      "recovery_via": [
+        "quiet_years",
+        "summer_growth",
+        "seed_rain",
+        "germination"
+      ],
+      "quiet_promotion_path_exists": true
+    },
+    {
+      "stages": [
+        3,
+        4
+      ],
+      "loop": [
+        "先锋乔木林",
+        "成熟阔叶林"
+      ],
+      "gated_by": "重扰动使土壤低于 成熟阔叶林 维持门槛 76.5，且该阶段由当年晋级获得",
+      "recovery_via": [
+        "quiet_years",
+        "summer_growth",
+        "seed_rain",
+        "germination"
+      ],
+      "quiet_promotion_path_exists": true
+    }
+  ],
+  "maps": [
+    {
+      "scenario": "s1_pair_pre_seed",
+      "scenario_name": "S1A 成对弃耕地·种子成熟前扰动",
+      "visited_stages": [
+        0,
+        1
+      ],
+      "reachable_stages": [
+        0,
+        1
+      ],
+      "unreachable_stages": [
+        2,
+        3,
+        4
+      ],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": true,
+          "first_visit": {
+            "year": 2,
+            "phase": "秋末结算",
+            "color": "#8fbf5f"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 2,
+          "type": "disturbance"
+        },
+        {
+          "year": 2,
+          "phase": "秋末结算",
+          "pid": 4,
+          "type": "promotion"
+        },
+        {
+          "year": 2,
+          "phase": "秋末结算",
+          "pid": 5,
+          "type": "promotion"
+        },
+        {
+          "year": 4,
+          "phase": "秋末结算",
+          "pid": 1,
+          "type": "promotion"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "reachable",
+        "2": "not_reached_in_horizon",
+        "3": "not_reached_in_horizon",
+        "4": "map_missing_recovery"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    },
+    {
+      "scenario": "s1_pair_post_seed",
+      "scenario_name": "S1B 成对弃耕地·种子成熟后扰动",
+      "visited_stages": [
+        0,
+        1
+      ],
+      "reachable_stages": [
+        0,
+        1
+      ],
+      "unreachable_stages": [
+        2,
+        3,
+        4
+      ],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": true,
+          "first_visit": {
+            "year": 2,
+            "phase": "秋末结算",
+            "color": "#8fbf5f"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 2,
+          "type": "disturbance"
+        },
+        {
+          "year": 2,
+          "phase": "秋末结算",
+          "pid": 3,
+          "type": "promotion"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "reachable",
+        "2": "not_reached_in_horizon",
+        "3": "not_reached_in_horizon",
+        "4": "map_missing_recovery"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    },
+    {
+      "scenario": "s2_disturb_first",
+      "scenario_name": "S2A 同年先扰动后晋级",
+      "visited_stages": [
+        0,
+        1
+      ],
+      "reachable_stages": [
+        0,
+        1
+      ],
+      "unreachable_stages": [
+        2,
+        3,
+        4
+      ],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": true,
+          "first_visit": {
+            "year": 3,
+            "phase": "秋末结算",
+            "color": "#8fbf5f"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 2,
+          "type": "disturbance"
+        },
+        {
+          "year": 3,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion"
+        },
+        {
+          "year": 3,
+          "phase": "秋末结算",
+          "pid": 1,
+          "type": "promotion"
+        },
+        {
+          "year": 3,
+          "phase": "秋末结算",
+          "pid": 2,
+          "type": "promotion"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "reachable",
+        "2": "not_reached_in_horizon",
+        "3": "not_reached_in_horizon",
+        "4": "map_missing_recovery"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    },
+    {
+      "scenario": "s2_promote_first",
+      "scenario_name": "S2B 同年先晋级后扰动",
+      "visited_stages": [
+        0,
+        1
+      ],
+      "reachable_stages": [
+        0,
+        1
+      ],
+      "unreachable_stages": [
+        2,
+        3,
+        4
+      ],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "秋末结算",
+            "color": "#8fbf5f"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 0,
+          "type": "promotion"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 1,
+          "type": "promotion"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 2,
+          "type": "promotion"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 2,
+          "type": "disturbance"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "reachable",
+        "2": "not_reached_in_horizon",
+        "3": "not_reached_in_horizon",
+        "4": "map_missing_recovery"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    },
+    {
+      "scenario": "s3_disturb_before_promotion",
+      "scenario_name": "S3A 虚构扰动在晋级之前",
+      "visited_stages": [
+        0,
+        1,
+        2
+      ],
+      "reachable_stages": [
+        0,
+        1,
+        2
+      ],
+      "unreachable_stages": [
+        3,
+        4
+      ],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": true,
+          "first_visit": {
+            "year": 3,
+            "phase": "秋末结算",
+            "color": "#8fbf5f"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": true,
+          "first_visit": {
+            "year": 4,
+            "phase": "秋末结算",
+            "color": "#4f9a41"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 3,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion"
+        },
+        {
+          "year": 3,
+          "phase": "秋末结算",
+          "pid": 1,
+          "type": "promotion"
+        },
+        {
+          "year": 4,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion"
+        },
+        {
+          "year": 4,
+          "phase": "秋末结算",
+          "pid": 1,
+          "type": "promotion"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "reachable",
+        "2": "reachable",
+        "3": "not_reached_in_horizon",
+        "4": "map_missing_recovery"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    },
+    {
+      "scenario": "s3_disturb_after_promotion",
+      "scenario_name": "S3B 虚构扰动在晋级之后",
+      "visited_stages": [
+        0,
+        1,
+        2
+      ],
+      "reachable_stages": [
+        0,
+        1,
+        2
+      ],
+      "unreachable_stages": [
+        3,
+        4
+      ],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "秋末结算",
+            "color": "#8fbf5f"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": true,
+          "first_visit": {
+            "year": 4,
+            "phase": "秋末结算",
+            "color": "#4f9a41"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 0,
+          "type": "promotion"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 1,
+          "type": "promotion"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 4,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion"
+        },
+        {
+          "year": 4,
+          "phase": "秋末结算",
+          "pid": 1,
+          "type": "promotion"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "reachable",
+        "2": "reachable",
+        "3": "not_reached_in_horizon",
+        "4": "map_missing_recovery"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    },
+    {
+      "scenario": "s4_fallow_transect",
+      "scenario_name": "S4 休耕区样带（切换年份看色块）",
+      "visited_stages": [
+        0,
+        1
+      ],
+      "reachable_stages": [
+        0,
+        1
+      ],
+      "unreachable_stages": [
+        2,
+        3,
+        4
+      ],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 2,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": true,
+          "first_visit": {
+            "year": 2,
+            "phase": "秋末结算",
+            "color": "#8fbf5f"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 2,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 2,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 2,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 2,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 2,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 3,
+          "type": "disturbance_skipped"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 4,
+          "type": "disturbance_skipped"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 5,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 6,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 7,
+          "type": "disturbance"
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟前",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟前",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟前",
+          "pid": 2,
+          "type": "disturbance"
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟前",
+          "pid": 3,
+          "type": "disturbance_skipped"
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟前",
+          "pid": 4,
+          "type": "disturbance_skipped"
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟前",
+          "pid": 5,
+          "type": "disturbance"
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟前",
+          "pid": 6,
+          "type": "disturbance"
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟前",
+          "pid": 7,
+          "type": "disturbance"
+        },
+        {
+          "year": 2,
+          "phase": "秋末结算",
+          "pid": 4,
+          "type": "promotion"
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟前",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟前",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟前",
+          "pid": 2,
+          "type": "disturbance"
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟前",
+          "pid": 3,
+          "type": "disturbance_skipped"
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟前",
+          "pid": 4,
+          "type": "disturbance_skipped"
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟前",
+          "pid": 5,
+          "type": "disturbance"
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟前",
+          "pid": 6,
+          "type": "disturbance"
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟前",
+          "pid": 7,
+          "type": "disturbance"
+        },
+        {
+          "year": 4,
+          "phase": "秋末结算",
+          "pid": 3,
+          "type": "promotion"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "reachable",
+        "2": "not_reached_in_horizon",
+        "3": "map_missing_recovery",
+        "4": "map_missing_recovery"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    },
+    {
+      "scenario": "s5_two_disturbances_same_year",
+      "scenario_name": "S5 同年两次短期扰动",
+      "visited_stages": [
+        0,
+        1
+      ],
+      "reachable_stages": [
+        0,
+        1
+      ],
+      "unreachable_stages": [
+        2,
+        3,
+        4
+      ],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 2,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": true,
+          "first_visit": {
+            "year": 3,
+            "phase": "秋末结算",
+            "color": "#8fbf5f"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 2,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 2,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 2,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 2,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 2,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 3,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 2,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 3,
+          "type": "disturbance"
+        },
+        {
+          "year": 3,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion"
+        },
+        {
+          "year": 3,
+          "phase": "秋末结算",
+          "pid": 1,
+          "type": "promotion"
+        },
+        {
+          "year": 3,
+          "phase": "秋末结算",
+          "pid": 2,
+          "type": "promotion"
+        },
+        {
+          "year": 3,
+          "phase": "秋末结算",
+          "pid": 3,
+          "type": "promotion"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "reachable",
+        "2": "not_reached_in_horizon",
+        "3": "map_missing_recovery",
+        "4": "map_missing_recovery"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    },
+    {
+      "scenario": "s6_short_interval",
+      "scenario_name": "S6A 短间隔扰动（每年一次）",
+      "visited_stages": [
+        0
+      ],
+      "reachable_stages": [
+        0
+      ],
+      "unreachable_stages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟前",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟前",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟前",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟前",
+          "pid": 1,
+          "type": "disturbance"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "not_reached_in_horizon",
+        "2": "map_missing_recovery",
+        "3": "map_missing_recovery",
+        "4": "map_missing_recovery"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    },
+    {
+      "scenario": "s6_long_interval",
+      "scenario_name": "S6B 长间隔扰动（仅第1年）",
+      "visited_stages": [
+        0,
+        1
+      ],
+      "reachable_stages": [
+        0,
+        1
+      ],
+      "unreachable_stages": [
+        2,
+        3,
+        4
+      ],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": true,
+          "first_visit": {
+            "year": 3,
+            "phase": "秋末结算",
+            "color": "#8fbf5f"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 0,
+          "type": "disturbance"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 3,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "reachable",
+        "2": "not_reached_in_horizon",
+        "3": "not_reached_in_horizon",
+        "4": "map_missing_recovery"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    },
+    {
+      "scenario": "s7_mini_transect",
+      "scenario_name": "S7 迷你样带·逐季回看",
+      "visited_stages": [
+        0,
+        1
+      ],
+      "reachable_stages": [
+        0,
+        1
+      ],
+      "unreachable_stages": [
+        2,
+        3,
+        4
+      ],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": true,
+          "first_visit": {
+            "year": 2,
+            "phase": "秋末结算",
+            "color": "#8fbf5f"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 2,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion"
+        },
+        {
+          "year": 2,
+          "phase": "秋末结算",
+          "pid": 2,
+          "type": "promotion"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "reachable",
+        "2": "map_missing_recovery",
+        "3": "map_missing_recovery",
+        "4": "map_missing_recovery"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    },
+    {
+      "scenario": "s8_old_map",
+      "scenario_name": "S8 旧地图保留范围判决",
+      "visited_stages": [
+        0,
+        1
+      ],
+      "reachable_stages": [
+        0,
+        1
+      ],
+      "unreachable_stages": [
+        2,
+        3,
+        4
+      ],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": true,
+          "first_visit": {
+            "year": 2,
+            "phase": "秋末结算",
+            "color": "#8fbf5f"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 3,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "not_reached_in_horizon"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 2,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion"
+        },
+        {
+          "year": 2,
+          "phase": "秋末结算",
+          "pid": 2,
+          "type": "promotion"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "reachable",
+        "2": "not_reached_in_horizon",
+        "3": "not_reached_in_horizon",
+        "4": "not_reached_in_horizon"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    },
+    {
+      "scenario": "s9_copy_variant",
+      "scenario_name": "S9 S7 输入副本·加重扰动",
+      "visited_stages": [
+        0,
+        1
+      ],
+      "reachable_stages": [
+        0,
+        1
+      ],
+      "unreachable_stages": [
+        2,
+        3,
+        4
+      ],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": true,
+          "first_visit": {
+            "year": 2,
+            "phase": "秋末结算",
+            "color": "#8fbf5f"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": false,
+          "first_visit": null,
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 1,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "map_missing_recovery"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 1,
+          "phase": "种子成熟前",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 2,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion"
+        },
+        {
+          "year": 2,
+          "phase": "秋末结算",
+          "pid": 2,
+          "type": "promotion"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "reachable",
+        "2": "map_missing_recovery",
+        "3": "map_missing_recovery",
+        "4": "map_missing_recovery"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    },
+    {
+      "scenario": "s10_bare_ground_recovery",
+      "scenario_name": "S10 空地受扰后重演（全阶段色块）",
+      "visited_stages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "reachable_stages": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unreachable_stages": [],
+      "per_stage": {
+        "0": {
+          "name": "弃耕地先锋草甸",
+          "color": "#d9c26a",
+          "visited": true,
+          "first_visit": {
+            "year": 1,
+            "phase": "春萌发",
+            "color": "#d9c26a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 22,
+          "quiet_years_required": 0,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "1": {
+          "name": "多年生草地",
+          "color": "#8fbf5f",
+          "visited": true,
+          "first_visit": {
+            "year": 5,
+            "phase": "秋末结算",
+            "color": "#8fbf5f"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 22,
+          "quiet_years_required": 1,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "2": {
+          "name": "灌丛",
+          "color": "#4f9a41",
+          "visited": true,
+          "first_visit": {
+            "year": 10,
+            "phase": "秋末结算",
+            "color": "#4f9a41"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 22,
+          "quiet_years_required": 2,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "3": {
+          "name": "先锋乔木林",
+          "color": "#2f6b3a",
+          "visited": true,
+          "first_visit": {
+            "year": 15,
+            "phase": "秋末结算",
+            "color": "#2f6b3a"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 22,
+          "quiet_years_required": 3,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        },
+        "4": {
+          "name": "成熟阔叶林",
+          "color": "#163f24",
+          "visited": true,
+          "first_visit": {
+            "year": 20,
+            "phase": "秋末结算",
+            "color": "#163f24"
+          },
+          "rule_allows_recovery": true,
+          "map_has_recovery_window": true,
+          "quiet_years_available": 22,
+          "quiet_years_required": 4,
+          "plots_denied_recovery": [],
+          "status": "reachable"
+        }
+      },
+      "fired_transitions": [
+        {
+          "year": 2,
+          "phase": "种子成熟前",
+          "pid": 1,
+          "type": "disturbance"
+        },
+        {
+          "year": 5,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion"
+        },
+        {
+          "year": 5,
+          "phase": "秋末结算",
+          "pid": 2,
+          "type": "promotion"
+        },
+        {
+          "year": 8,
+          "phase": "秋末结算",
+          "pid": 1,
+          "type": "promotion"
+        },
+        {
+          "year": 10,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion"
+        },
+        {
+          "year": 10,
+          "phase": "秋末结算",
+          "pid": 2,
+          "type": "promotion"
+        },
+        {
+          "year": 13,
+          "phase": "秋末结算",
+          "pid": 1,
+          "type": "promotion"
+        },
+        {
+          "year": 15,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion"
+        },
+        {
+          "year": 15,
+          "phase": "秋末结算",
+          "pid": 2,
+          "type": "promotion"
+        },
+        {
+          "year": 18,
+          "phase": "秋末结算",
+          "pid": 1,
+          "type": "promotion"
+        },
+        {
+          "year": 20,
+          "phase": "秋末结算",
+          "pid": 2,
+          "type": "promotion"
+        },
+        {
+          "year": 23,
+          "phase": "秋末结算",
+          "pid": 1,
+          "type": "promotion"
+        }
+      ],
+      "recovery_status": {
+        "0": "reachable",
+        "1": "reachable",
+        "2": "reachable",
+        "3": "reachable",
+        "4": "reachable"
+      },
+      "fingerprint": "ce772b8601fc0077"
+    }
+  ]
+}

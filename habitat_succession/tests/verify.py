@@ -1,9 +1,13 @@
-"""对 13 项需求的可复现自动验证：python3 -m habitat_succession.tests.verify"""
+"""对全部需求的可复现自动验证：python3 -m habitat_succession.tests.verify"""
 
 from __future__ import annotations
 
+import copy
+
 from .. import engines
+from .. import rules as R
 from ..input_data import get_scenario, make_variant, SCENARIOS
+from ..previewer import Previewer, map_fingerprint
 
 PASS, FAIL = "通过", "失败"
 results: list[tuple[str, str, str]] = []
@@ -150,8 +154,175 @@ check("S9 输入副本（加重扰动）输出不同于原场景",
       != [(p["cover"], p["soil"]) for p in r1["final"]],
       "受扰地块覆盖/土壤发生变化")
 
+# 14. 规则资产 → 转移图检查器：派生边、不可达阶段、扰动门循环
+graph = R.build_rule_graph()
+kinds = {(e.src, e.dst, e.kind) for e in graph.edges}
+check("规则图派生全部晋级边(0→1..3→4)",
+      all((i, i + 1, "promotion") in kinds for i in range(4)),
+      f"{len(graph.edges)} 条边")
+check("规则图派生扰动回退边与休耕保护边",
+      all((i, i - 1, "rollback") in kinds for i in range(1, 5))
+      and (0, 0, "fallow_block") in kinds,
+      "回退 1..0..4..3 + 休耕自环")
+check("当前规则全集下无永远走不到的阶段",
+      R.unreachable_stages(graph) == [],
+      f"不可达={R.unreachable_stages(graph)}")
+gated = R.disturbance_gated_cycles(graph)
+check("识别只能经扰动恢复的循环（每个回退边成环）",
+      len(gated) == 4 and all(c["recovery_via"] for c in gated),
+      f"{len(gated)} 个扰动门循环")
+
+# 15. 区分“当前地图缺少恢复事件”与“规则全集不允许恢复”
+short_audit = R.audit_map({**get_scenario("s6_short_interval"),
+                           "key": "s6_short_interval"}, graph)
+check("短间隔地图：缺恢复事件被标 map_missing_recovery",
+      short_audit.recovery_status[2] == "map_missing_recovery"
+      and short_audit.per_stage[2]["quiet_years_available"]
+      < short_audit.per_stage[2]["quiet_years_required"],
+      f"阶段2={short_audit.recovery_status[2]}")
+long_audit = R.audit_map({**get_scenario("s6_long_interval"),
+                          "key": "s6_long_interval"}, graph)
+check("长间隔地图：有恢复窗口的未抵达不被误判为缺恢复",
+      long_audit.recovery_status[2] == "not_reached_in_horizon",
+      f"阶段2={long_audit.recovery_status[2]}")
+# 篡改规则（删掉通往成熟林的晋级边）→ 规则级禁止恢复
+tampered = R.build_rule_graph()
+tampered.edges = [e for e in tampered.edges
+                  if not (e.kind == "promotion" and e.dst == 4)]
+tampered.adjacency = {i: [e for e in tampered.edges if e.src == i]
+                      for i in range(5)}
+tampered_audit = R.audit_map({**get_scenario("s6_long_interval"),
+                              "key": "x"}, tampered)
+check("删掉晋级边后成熟林被判 rule_forbidden（非地图问题）",
+      R.unreachable_stages(tampered) == [4]
+      and tampered_audit.recovery_status[4] == "rule_forbidden",
+      f"阶段4={tampered_audit.recovery_status[4]}")
+
+# 16. 兼容清单覆盖全部内置地图且带规则指纹
+compat = R.compatibility_list(SCENARIOS, graph)
+check("兼容清单逐张地图重算可达条件",
+      len(compat["maps"]) == len(SCENARIOS)
+      and all("per_stage" in m and "fingerprint" in m for m in compat["maps"]),
+      f"{len(compat['maps'])} 张地图，指纹 {compat['rule_fingerprint']}")
+
+# 17. 一次性扰动预演：最短季节序列 + 删除扰动源后路线失效
+pv = Previewer(get_scenario("s6_long_interval"))
+route = pv.shortest_route(0, 1, intensity=0.5)
+check("预演给出通向下一阶段的最短季节序列",
+      route.reachable and route.length_seasons > 0
+      and route.season_sequence[-1]["stage"] == 1
+      and len(route.color_sequence) == route.length_seasons,
+      f"{route.length_seasons} 季，扰动落第 {route.disturbance_year} 年")
+verify_before = pv.verify_route(route)
+check("路线先通过实际推进复核（指纹一致且确实可达）",
+      verify_before["ok"] and 1 in verify_before["actual_reachable_stages"],
+      f"实际可达 {verify_before['actual_reachable_stages']}")
+removed = pv.remove_disturbance_source(pid=0)
+check("删除一次性扰动源后曾经生成的路线失效",
+      removed == 1 and not route.valid
+      and not route.disturbance_source_present
+      and not pv.verify_route(route)["ok"],
+      f"删除 {removed} 个，原因：{route.invalid_reason}")
+
+# 18. 用地图实际推进读出可达阶段，防止缓存旧路线让新规则误过验收
+pv2 = Previewer(get_scenario("s6_long_interval"))
+route2 = pv2.shortest_route(0, 1, intensity=0.5)
+stale_fp = route2.rule_fingerprint
+# 模拟规则资产变更：替换检查器图并刷新指纹
+pv2.graph = tampered
+pv2.rule_fp = R.rule_fingerprint(tampered)
+verify_stale = pv2.verify_route(route2)
+check("规则指纹变化后旧路线无法通过验收",
+      stale_fp != pv2.rule_fp and not verify_stale["ok"]
+      and any("指纹过期" in p for p in verify_stale["problems"]),
+      f"{stale_fp} → {pv2.rule_fp}")
+# 地图被改动（地块条件变化）后地图指纹同样失效
+pv3 = Previewer(get_scenario("s7_mini_transect"))
+route3 = pv3.shortest_route(0, 1, intensity=0.7)
+old_map_fp = route3.map_fingerprint
+pv3.scenario["plots"][0]["soil"] = 99.0
+check("地图改动后地图指纹变化，缓存路线被标记过期",
+      old_map_fp != map_fingerprint(pv3.scenario)
+      and any("地图" in p for p in pv3.verify_route(route3)["problems"]),
+      f"{old_map_fp} → {map_fingerprint(pv3.scenario)}")
+
+# 19. S10 从空地重演受扰演替：核对阶段前置条件与色块预期
+s10 = get_scenario("s10_bare_ground_recovery")
+s10["engine"] = "ordered"
+r10 = engines.run(s10)
+visited10 = sorted({c["stage"] for yr in r10["timeline"]
+                    for snap in yr["phases"].values() for c in snap})
+check("S10 空地重演在年程内点亮全部五个阶段",
+      visited10 == [0, 1, 2, 3, 4], f"抵达阶段={visited10}")
+# 阶段前置：每次冬季休眠跃迁最多 +1（早期群落不能一步跃为成熟林）
+no_skip = all(
+    r10["timeline"][y]["phases"]["冬季休眠"][pid]["stage"]
+    - r10["timeline"][y - 1]["phases"]["冬季休眠"][pid]["stage"] <= 1
+    for y in range(1, len(r10["timeline"]))
+    for pid in range(len(r10["final"])))
+check("S10 前置条件：任一地块每年最多升一级", no_skip)
+# 预期首达年份与可执行检查数据一致
+first10 = {pid: {} for pid in range(3)}
+for yr in r10["timeline"]:
+    for pid, cell in enumerate(yr["phases"]["冬季休眠"]):
+        first10[pid].setdefault(cell["stage"], yr["year"])
+expect = s10["expected_first_stage_year"]
+expect_ok = all(first10[pid].get(st) == yr
+                for pid, m in expect.items() for st, yr in m.items())
+check("S10 演替阶段色块首达年份符合内置预期",
+      expect_ok, f"实测首达={first10}")
+# 色块与阶段一一对应
+color_ok = all(c["color"] == R.STAGE_COLORS[c["stage"]]
+               for yr in r10["timeline"] for snap in yr["phases"].values()
+               for c in snap)
+check("S10 色块与演替阶段严格对应", color_ok)
+
+# 20. S5 同年两次短期扰动：覆盖“双扰动”且不可跃为成熟林
+s5 = run("s5_two_disturbances_same_year")
+n_disturb_events = len({(e["phase"], e.get("effect", {}).get("timing"))
+                        for e in s5["log"]
+                        if e["year"] == 1 and e["type"] == "disturbance"})
+check("S5 同年结算两次短期扰动事件",
+      n_disturb_events == 2, f"第1年独立扰动事件={n_disturb_events}")
+# 通用不变量：任意相邻季相、任意地块阶段最多 +1（早期群落不能一步成熟林）
+max_jump_ok = True
+for t in s5["timeline"]:
+    seq = list(t["phases"].values())
+    for a, b in zip(seq, seq[1:]):
+        for x, y in zip(a, b):
+            if y["stage"] - x["stage"] > 1:
+                max_jump_ok = False
+check("S5 早期群落不能一步跃为成熟林（季相级最多 +1）",
+      max_jump_ok and max(p["stage"] for p in s5["final"]) <= 1)
+
+# 21. 故意破坏弃耕农田样带引用 → 新工具定位 → 修正 → 复核色块
+broken_lib = copy.deepcopy(SCENARIOS)
+broken_lib["s4_fallow_transect"]["events"][0]["plots"] = [0, 99]
+problems = R.check_references(graph, broken_lib)
+located = next((p for p in problems
+                if p["scenario"] == "s4_fallow_transect"
+                and "pid=99" in p["problem"]), None)
+check("破坏引用后检查器能定位坏引用与修复提示",
+      located is not None and located["fix_hint"],
+      located["problem"] if located else "未定位")
+# 修正：把 pid 改回真实地块 7，再复核引用与色块
+fixed_lib = copy.deepcopy(broken_lib)
+fixed_lib["s4_fallow_transect"]["events"][0]["plots"] = [0, 1, 2, 3, 4, 5, 6, 7]
+check("修正后引用检查恢复通过",
+      R.check_references(graph, fixed_lib) == [])
+fixed_sc = copy.deepcopy(fixed_lib["s4_fallow_transect"])
+fixed_sc["engine"] = "ordered"
+refixed = engines.run(fixed_sc)
+baseline = run("s4_fallow_transect")
+check("修正后 S4 色块与原始样带逐位一致",
+      [[c["stage"] for c in yr["phases"]["冬季休眠"]]
+       for yr in refixed["timeline"]]
+      == [[c["stage"] for c in yr["phases"]["冬季休眠"]]
+          for yr in baseline["timeline"]],
+      "末年=" + "".join(str(c["stage"]) for c in refixed["final"]))
+
 # 场景总数
-check("场景库覆盖全部试验", len(SCENARIOS) == 13, f"{len(SCENARIOS)} 个场景")
+check("场景库覆盖全部试验", len(SCENARIOS) == 14, f"{len(SCENARIOS)} 个场景")
 
 
 def main() -> int:

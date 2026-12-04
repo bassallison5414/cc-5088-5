@@ -1,0 +1,79 @@
+{
+  "name": "S10 空地受扰后重演（全阶段色块）",
+  "seed": 4242,
+  "years": 24,
+  "dispersal_radius": 1,
+  "plots": [
+    {
+      "pid": 0,
+      "stage": 0,
+      "cover": 0.06,
+      "soil": 8.0,
+      "years_undisturbed": 0,
+      "established": [],
+      "seedbank": {
+        "forb": 14,
+        "grass": 10,
+        "shrub": 8,
+        "pioneer_tree": 6,
+        "climax_tree": 6
+      }
+    },
+    {
+      "pid": 1,
+      "stage": 0,
+      "cover": 0.06,
+      "soil": 8.0,
+      "years_undisturbed": 0,
+      "established": [],
+      "seedbank": {
+        "forb": 14,
+        "grass": 10,
+        "shrub": 8,
+        "pioneer_tree": 6,
+        "climax_tree": 6
+      }
+    },
+    {
+      "pid": 2,
+      "stage": 0,
+      "cover": 0.06,
+      "soil": 8.0,
+      "years_undisturbed": 0,
+      "established": [],
+      "seedbank": {
+        "forb": 14,
+        "grass": 10,
+        "shrub": 8,
+        "pioneer_tree": 6,
+        "climax_tree": 6
+      }
+    }
+  ],
+  "events": [
+    {
+      "year": 2,
+      "kind": "disturbance",
+      "when": "pre_seed",
+      "order": 1,
+      "plots": [
+        1
+      ],
+      "intensity": 0.7
+    }
+  ],
+  "expected_first_stage_year": {
+    "0": {
+      "1": 5,
+      "2": 10,
+      "3": 15
+    },
+    "2": {
+      "1": 5,
+      "2": 10,
+      "3": 15,
+      "4": 20
+    }
+  },
+  "engine": "ordered"
+}
