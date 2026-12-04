@@ -1,0 +1,1265 @@
+{
+  "scenario": "S1A 成对弃耕地·种子成熟前扰动",
+  "engine": "batch",
+  "seed": 20261204,
+  "years": 3,
+  "final": [
+    {
+      "stage": 1,
+      "stage_name": "多年生草地",
+      "color": "#8fbf5f",
+      "cover": 0.722,
+      "soil": 16.0,
+      "soil_margin": -29.0,
+      "fallow": false,
+      "years_undisturbed": 1,
+      "seedbank": {
+        "forb": 1,
+        "grass": 27
+      },
+      "last_disturb": null
+    },
+    {
+      "stage": 1,
+      "stage_name": "多年生草地",
+      "color": "#8fbf5f",
+      "cover": 0.721,
+      "soil": 15.0,
+      "soil_margin": -30.0,
+      "fallow": false,
+      "years_undisturbed": 1,
+      "seedbank": {
+        "forb": 3,
+        "grass": 35
+      },
+      "last_disturb": null
+    },
+    {
+      "stage": 1,
+      "stage_name": "多年生草地",
+      "color": "#8fbf5f",
+      "cover": 0.681,
+      "soil": 14.0,
+      "soil_margin": -31.0,
+      "fallow": false,
+      "years_undisturbed": 1,
+      "seedbank": {
+        "forb": 4,
+        "grass": 35
+      },
+      "last_disturb": null
+    },
+    {
+      "stage": 1,
+      "stage_name": "多年生草地",
+      "color": "#8fbf5f",
+      "cover": 1.0,
+      "soil": 35.0,
+      "soil_margin": -10.0,
+      "fallow": false,
+      "years_undisturbed": 3,
+      "seedbank": {
+        "grass": 47
+      },
+      "last_disturb": null
+    },
+    {
+      "stage": 1,
+      "stage_name": "多年生草地",
+      "color": "#8fbf5f",
+      "cover": 1.0,
+      "soil": 31.0,
+      "soil_margin": -14.0,
+      "fallow": false,
+      "years_undisturbed": 3,
+      "seedbank": {
+        "grass": 46
+      },
+      "last_disturb": null
+    },
+    {
+      "stage": 1,
+      "stage_name": "多年生草地",
+      "color": "#8fbf5f",
+      "cover": 1.0,
+      "soil": 34.0,
+      "soil_margin": -11.0,
+      "fallow": false,
+      "years_undisturbed": 3,
+      "seedbank": {
+        "grass": 33
+      },
+      "last_disturb": null
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1,
+      "phases": {
+        "年末汇总": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.321,
+            "soil": 16.1,
+            "soil_margin": -28.9,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "seedbank": {
+              "forb": 12,
+              "grass": 12
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.282,
+            "soil": 15.1,
+            "soil_margin": -9.9,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "seedbank": {
+              "forb": 16,
+              "grass": 8
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.248,
+            "soil": 14.1,
+            "soil_margin": -30.9,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "seedbank": {
+              "forb": 17,
+              "grass": 10
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.685,
+            "soil": 27.0,
+            "soil_margin": 2.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "seedbank": {
+              "forb": 18,
+              "grass": 11
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.599,
+            "soil": 23.0,
+            "soil_margin": -22.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "seedbank": {
+              "forb": 18,
+              "grass": 14
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.6,
+            "soil": 26.0,
+            "soil_margin": 1.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "seedbank": {
+              "forb": 19,
+              "grass": 5
+            },
+            "last_disturb": null
+          }
+        ]
+      },
+      "events": [
+        {
+          "year": 1,
+          "phase": "春萌发",
+          "pid": 0,
+          "type": "germination",
+          "emerged": {
+            "forb": 11,
+            "grass": 2
+          }
+        },
+        {
+          "year": 1,
+          "phase": "春萌发",
+          "pid": 1,
+          "type": "germination",
+          "emerged": {
+            "forb": 10
+          }
+        },
+        {
+          "year": 1,
+          "phase": "春萌发",
+          "pid": 2,
+          "type": "germination",
+          "emerged": {
+            "forb": 6,
+            "grass": 1
+          }
+        },
+        {
+          "year": 1,
+          "phase": "春萌发",
+          "pid": 3,
+          "type": "germination",
+          "emerged": {
+            "forb": 12
+          }
+        },
+        {
+          "year": 1,
+          "phase": "春萌发",
+          "pid": 4,
+          "type": "germination",
+          "emerged": {
+            "forb": 7,
+            "grass": 2
+          }
+        },
+        {
+          "year": 1,
+          "phase": "春萌发",
+          "pid": 5,
+          "type": "germination",
+          "emerged": {
+            "forb": 8
+          }
+        },
+        {
+          "year": 1,
+          "phase": "年末汇总",
+          "pid": 0,
+          "type": "disturbance_batch",
+          "effect": {
+            "applied": true,
+            "timing": "batch",
+            "intensity": 0.55,
+            "cover_loss": 0.3926,
+            "soil_loss": 9.9,
+            "seeds_removed": 0
+          }
+        },
+        {
+          "year": 1,
+          "phase": "年末汇总",
+          "pid": 1,
+          "type": "disturbance_batch",
+          "effect": {
+            "applied": true,
+            "timing": "batch",
+            "intensity": 0.55,
+            "cover_loss": 0.3451,
+            "soil_loss": 9.9,
+            "seeds_removed": 0
+          }
+        },
+        {
+          "year": 1,
+          "phase": "年末汇总",
+          "pid": 2,
+          "type": "disturbance_batch",
+          "effect": {
+            "applied": true,
+            "timing": "batch",
+            "intensity": 0.55,
+            "cover_loss": 0.3032,
+            "soil_loss": 9.9,
+            "seeds_removed": 0
+          }
+        },
+        {
+          "year": 1,
+          "phase": "年末汇总",
+          "pid": 0,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 11,
+            "forb": 6
+          }
+        },
+        {
+          "year": 1,
+          "phase": "年末汇总",
+          "pid": 1,
+          "type": "seed_rain_batch",
+          "added": {
+            "forb": 11,
+            "grass": 10
+          }
+        },
+        {
+          "year": 1,
+          "phase": "年末汇总",
+          "pid": 2,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 10,
+            "forb": 10
+          }
+        },
+        {
+          "year": 1,
+          "phase": "年末汇总",
+          "pid": 3,
+          "type": "seed_rain_batch",
+          "added": {
+            "forb": 15,
+            "grass": 14
+          }
+        },
+        {
+          "year": 1,
+          "phase": "年末汇总",
+          "pid": 4,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 14,
+            "forb": 14
+          }
+        },
+        {
+          "year": 1,
+          "phase": "年末汇总",
+          "pid": 5,
+          "type": "seed_rain_batch",
+          "added": {
+            "forb": 14,
+            "grass": 7
+          }
+        }
+      ]
+    },
+    {
+      "year": 2,
+      "phases": {
+        "年末汇总": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.377,
+            "soil": 12.0,
+            "soil_margin": -33.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "seedbank": {
+              "forb": 4,
+              "grass": 20
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.376,
+            "soil": 11.0,
+            "soil_margin": -34.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "seedbank": {
+              "forb": 6,
+              "grass": 21
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.336,
+            "soil": 10.0,
+            "soil_margin": -35.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "seedbank": {
+              "forb": 8,
+              "grass": 22
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 31.0,
+            "soil_margin": -14.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "seedbank": {
+              "forb": 5,
+              "grass": 36
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 27.0,
+            "soil_margin": -18.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "seedbank": {
+              "forb": 5,
+              "grass": 36
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 30.0,
+            "soil_margin": -15.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "seedbank": {
+              "forb": 5,
+              "grass": 24
+            },
+            "last_disturb": null
+          }
+        ]
+      },
+      "events": [
+        {
+          "year": 2,
+          "phase": "春萌发",
+          "pid": 0,
+          "type": "germination",
+          "emerged": {
+            "forb": 7,
+            "grass": 6
+          }
+        },
+        {
+          "year": 2,
+          "phase": "春萌发",
+          "pid": 1,
+          "type": "germination",
+          "emerged": {
+            "forb": 9,
+            "grass": 6
+          }
+        },
+        {
+          "year": 2,
+          "phase": "春萌发",
+          "pid": 2,
+          "type": "germination",
+          "emerged": {
+            "forb": 7,
+            "grass": 6
+          }
+        },
+        {
+          "year": 2,
+          "phase": "春萌发",
+          "pid": 3,
+          "type": "germination",
+          "emerged": {
+            "forb": 12,
+            "grass": 3
+          }
+        },
+        {
+          "year": 2,
+          "phase": "春萌发",
+          "pid": 4,
+          "type": "germination",
+          "emerged": {
+            "forb": 12,
+            "grass": 6
+          }
+        },
+        {
+          "year": 2,
+          "phase": "春萌发",
+          "pid": 5,
+          "type": "germination",
+          "emerged": {
+            "forb": 13,
+            "grass": 3
+          }
+        },
+        {
+          "year": 2,
+          "phase": "年末汇总",
+          "pid": 0,
+          "type": "disturbance_batch",
+          "effect": {
+            "applied": true,
+            "timing": "batch",
+            "intensity": 0.44999999999999996,
+            "cover_loss": 0.3082,
+            "soil_loss": 8.1,
+            "seeds_removed": 0
+          }
+        },
+        {
+          "year": 2,
+          "phase": "年末汇总",
+          "pid": 1,
+          "type": "disturbance_batch",
+          "effect": {
+            "applied": true,
+            "timing": "batch",
+            "intensity": 0.44999999999999996,
+            "cover_loss": 0.3076,
+            "soil_loss": 8.1,
+            "seeds_removed": 0
+          }
+        },
+        {
+          "year": 2,
+          "phase": "年末汇总",
+          "pid": 2,
+          "type": "disturbance_batch",
+          "effect": {
+            "applied": true,
+            "timing": "batch",
+            "intensity": 0.44999999999999996,
+            "cover_loss": 0.2753,
+            "soil_loss": 8.1,
+            "seeds_removed": 0
+          }
+        },
+        {
+          "year": 2,
+          "phase": "年末汇总",
+          "pid": 0,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 18
+          }
+        },
+        {
+          "year": 2,
+          "phase": "年末汇总",
+          "pid": 1,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 24
+          }
+        },
+        {
+          "year": 2,
+          "phase": "年末汇总",
+          "pid": 2,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 23
+          }
+        },
+        {
+          "year": 2,
+          "phase": "年末汇总",
+          "pid": 3,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 36
+          }
+        },
+        {
+          "year": 2,
+          "phase": "年末汇总",
+          "pid": 4,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 36
+          }
+        },
+        {
+          "year": 2,
+          "phase": "年末汇总",
+          "pid": 5,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 27
+          }
+        }
+      ]
+    },
+    {
+      "year": 3,
+      "phases": {
+        "年末汇总": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.722,
+            "soil": 16.0,
+            "soil_margin": -29.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "seedbank": {
+              "forb": 1,
+              "grass": 27
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.721,
+            "soil": 15.0,
+            "soil_margin": -30.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "seedbank": {
+              "forb": 3,
+              "grass": 35
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.681,
+            "soil": 14.0,
+            "soil_margin": -31.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "seedbank": {
+              "forb": 4,
+              "grass": 35
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 35.0,
+            "soil_margin": -10.0,
+            "fallow": false,
+            "years_undisturbed": 3,
+            "seedbank": {
+              "grass": 47
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 31.0,
+            "soil_margin": -14.0,
+            "fallow": false,
+            "years_undisturbed": 3,
+            "seedbank": {
+              "grass": 46
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 34.0,
+            "soil_margin": -11.0,
+            "fallow": false,
+            "years_undisturbed": 3,
+            "seedbank": {
+              "grass": 33
+            },
+            "last_disturb": null
+          }
+        ]
+      },
+      "events": [
+        {
+          "year": 3,
+          "phase": "春萌发",
+          "pid": 0,
+          "type": "germination",
+          "emerged": {
+            "forb": 2,
+            "grass": 10
+          }
+        },
+        {
+          "year": 3,
+          "phase": "春萌发",
+          "pid": 1,
+          "type": "germination",
+          "emerged": {
+            "forb": 2,
+            "grass": 10
+          }
+        },
+        {
+          "year": 3,
+          "phase": "春萌发",
+          "pid": 2,
+          "type": "germination",
+          "emerged": {
+            "forb": 3,
+            "grass": 9
+          }
+        },
+        {
+          "year": 3,
+          "phase": "春萌发",
+          "pid": 3,
+          "type": "germination",
+          "emerged": {
+            "forb": 4,
+            "grass": 15
+          }
+        },
+        {
+          "year": 3,
+          "phase": "春萌发",
+          "pid": 4,
+          "type": "germination",
+          "emerged": {
+            "forb": 4,
+            "grass": 16
+          }
+        },
+        {
+          "year": 3,
+          "phase": "春萌发",
+          "pid": 5,
+          "type": "germination",
+          "emerged": {
+            "forb": 4,
+            "grass": 11
+          }
+        },
+        {
+          "year": 3,
+          "phase": "年末汇总",
+          "pid": 0,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 23
+          }
+        },
+        {
+          "year": 3,
+          "phase": "年末汇总",
+          "pid": 1,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 31
+          }
+        },
+        {
+          "year": 3,
+          "phase": "年末汇总",
+          "pid": 2,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 29
+          }
+        },
+        {
+          "year": 3,
+          "phase": "年末汇总",
+          "pid": 3,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 36
+          }
+        },
+        {
+          "year": 3,
+          "phase": "年末汇总",
+          "pid": 4,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 36
+          }
+        },
+        {
+          "year": 3,
+          "phase": "年末汇总",
+          "pid": 5,
+          "type": "seed_rain_batch",
+          "added": {
+            "grass": 27
+          }
+        }
+      ]
+    }
+  ],
+  "log": [
+    {
+      "year": 1,
+      "phase": "春萌发",
+      "pid": 0,
+      "type": "germination",
+      "emerged": {
+        "forb": 11,
+        "grass": 2
+      }
+    },
+    {
+      "year": 1,
+      "phase": "春萌发",
+      "pid": 1,
+      "type": "germination",
+      "emerged": {
+        "forb": 10
+      }
+    },
+    {
+      "year": 1,
+      "phase": "春萌发",
+      "pid": 2,
+      "type": "germination",
+      "emerged": {
+        "forb": 6,
+        "grass": 1
+      }
+    },
+    {
+      "year": 1,
+      "phase": "春萌发",
+      "pid": 3,
+      "type": "germination",
+      "emerged": {
+        "forb": 12
+      }
+    },
+    {
+      "year": 1,
+      "phase": "春萌发",
+      "pid": 4,
+      "type": "germination",
+      "emerged": {
+        "forb": 7,
+        "grass": 2
+      }
+    },
+    {
+      "year": 1,
+      "phase": "春萌发",
+      "pid": 5,
+      "type": "germination",
+      "emerged": {
+        "forb": 8
+      }
+    },
+    {
+      "year": 1,
+      "phase": "年末汇总",
+      "pid": 0,
+      "type": "disturbance_batch",
+      "effect": {
+        "applied": true,
+        "timing": "batch",
+        "intensity": 0.55,
+        "cover_loss": 0.3926,
+        "soil_loss": 9.9,
+        "seeds_removed": 0
+      }
+    },
+    {
+      "year": 1,
+      "phase": "年末汇总",
+      "pid": 1,
+      "type": "disturbance_batch",
+      "effect": {
+        "applied": true,
+        "timing": "batch",
+        "intensity": 0.55,
+        "cover_loss": 0.3451,
+        "soil_loss": 9.9,
+        "seeds_removed": 0
+      }
+    },
+    {
+      "year": 1,
+      "phase": "年末汇总",
+      "pid": 2,
+      "type": "disturbance_batch",
+      "effect": {
+        "applied": true,
+        "timing": "batch",
+        "intensity": 0.55,
+        "cover_loss": 0.3032,
+        "soil_loss": 9.9,
+        "seeds_removed": 0
+      }
+    },
+    {
+      "year": 1,
+      "phase": "年末汇总",
+      "pid": 0,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 11,
+        "forb": 6
+      }
+    },
+    {
+      "year": 1,
+      "phase": "年末汇总",
+      "pid": 1,
+      "type": "seed_rain_batch",
+      "added": {
+        "forb": 11,
+        "grass": 10
+      }
+    },
+    {
+      "year": 1,
+      "phase": "年末汇总",
+      "pid": 2,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 10,
+        "forb": 10
+      }
+    },
+    {
+      "year": 1,
+      "phase": "年末汇总",
+      "pid": 3,
+      "type": "seed_rain_batch",
+      "added": {
+        "forb": 15,
+        "grass": 14
+      }
+    },
+    {
+      "year": 1,
+      "phase": "年末汇总",
+      "pid": 4,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 14,
+        "forb": 14
+      }
+    },
+    {
+      "year": 1,
+      "phase": "年末汇总",
+      "pid": 5,
+      "type": "seed_rain_batch",
+      "added": {
+        "forb": 14,
+        "grass": 7
+      }
+    },
+    {
+      "year": 2,
+      "phase": "春萌发",
+      "pid": 0,
+      "type": "germination",
+      "emerged": {
+        "forb": 7,
+        "grass": 6
+      }
+    },
+    {
+      "year": 2,
+      "phase": "春萌发",
+      "pid": 1,
+      "type": "germination",
+      "emerged": {
+        "forb": 9,
+        "grass": 6
+      }
+    },
+    {
+      "year": 2,
+      "phase": "春萌发",
+      "pid": 2,
+      "type": "germination",
+      "emerged": {
+        "forb": 7,
+        "grass": 6
+      }
+    },
+    {
+      "year": 2,
+      "phase": "春萌发",
+      "pid": 3,
+      "type": "germination",
+      "emerged": {
+        "forb": 12,
+        "grass": 3
+      }
+    },
+    {
+      "year": 2,
+      "phase": "春萌发",
+      "pid": 4,
+      "type": "germination",
+      "emerged": {
+        "forb": 12,
+        "grass": 6
+      }
+    },
+    {
+      "year": 2,
+      "phase": "春萌发",
+      "pid": 5,
+      "type": "germination",
+      "emerged": {
+        "forb": 13,
+        "grass": 3
+      }
+    },
+    {
+      "year": 2,
+      "phase": "年末汇总",
+      "pid": 0,
+      "type": "disturbance_batch",
+      "effect": {
+        "applied": true,
+        "timing": "batch",
+        "intensity": 0.44999999999999996,
+        "cover_loss": 0.3082,
+        "soil_loss": 8.1,
+        "seeds_removed": 0
+      }
+    },
+    {
+      "year": 2,
+      "phase": "年末汇总",
+      "pid": 1,
+      "type": "disturbance_batch",
+      "effect": {
+        "applied": true,
+        "timing": "batch",
+        "intensity": 0.44999999999999996,
+        "cover_loss": 0.3076,
+        "soil_loss": 8.1,
+        "seeds_removed": 0
+      }
+    },
+    {
+      "year": 2,
+      "phase": "年末汇总",
+      "pid": 2,
+      "type": "disturbance_batch",
+      "effect": {
+        "applied": true,
+        "timing": "batch",
+        "intensity": 0.44999999999999996,
+        "cover_loss": 0.2753,
+        "soil_loss": 8.1,
+        "seeds_removed": 0
+      }
+    },
+    {
+      "year": 2,
+      "phase": "年末汇总",
+      "pid": 0,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 18
+      }
+    },
+    {
+      "year": 2,
+      "phase": "年末汇总",
+      "pid": 1,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 24
+      }
+    },
+    {
+      "year": 2,
+      "phase": "年末汇总",
+      "pid": 2,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 23
+      }
+    },
+    {
+      "year": 2,
+      "phase": "年末汇总",
+      "pid": 3,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 36
+      }
+    },
+    {
+      "year": 2,
+      "phase": "年末汇总",
+      "pid": 4,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 36
+      }
+    },
+    {
+      "year": 2,
+      "phase": "年末汇总",
+      "pid": 5,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 27
+      }
+    },
+    {
+      "year": 3,
+      "phase": "春萌发",
+      "pid": 0,
+      "type": "germination",
+      "emerged": {
+        "forb": 2,
+        "grass": 10
+      }
+    },
+    {
+      "year": 3,
+      "phase": "春萌发",
+      "pid": 1,
+      "type": "germination",
+      "emerged": {
+        "forb": 2,
+        "grass": 10
+      }
+    },
+    {
+      "year": 3,
+      "phase": "春萌发",
+      "pid": 2,
+      "type": "germination",
+      "emerged": {
+        "forb": 3,
+        "grass": 9
+      }
+    },
+    {
+      "year": 3,
+      "phase": "春萌发",
+      "pid": 3,
+      "type": "germination",
+      "emerged": {
+        "forb": 4,
+        "grass": 15
+      }
+    },
+    {
+      "year": 3,
+      "phase": "春萌发",
+      "pid": 4,
+      "type": "germination",
+      "emerged": {
+        "forb": 4,
+        "grass": 16
+      }
+    },
+    {
+      "year": 3,
+      "phase": "春萌发",
+      "pid": 5,
+      "type": "germination",
+      "emerged": {
+        "forb": 4,
+        "grass": 11
+      }
+    },
+    {
+      "year": 3,
+      "phase": "年末汇总",
+      "pid": 0,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 23
+      }
+    },
+    {
+      "year": 3,
+      "phase": "年末汇总",
+      "pid": 1,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 31
+      }
+    },
+    {
+      "year": 3,
+      "phase": "年末汇总",
+      "pid": 2,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 29
+      }
+    },
+    {
+      "year": 3,
+      "phase": "年末汇总",
+      "pid": 3,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 36
+      }
+    },
+    {
+      "year": 3,
+      "phase": "年末汇总",
+      "pid": 4,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 36
+      }
+    },
+    {
+      "year": 3,
+      "phase": "年末汇总",
+      "pid": 5,
+      "type": "seed_rain_batch",
+      "added": {
+        "grass": 27
+      }
+    }
+  ],
+  "stage_colors": [
+    "#d9c26a",
+    "#8fbf5f",
+    "#4f9a41",
+    "#2f6b3a",
+    "#163f24"
+  ],
+  "stage_names": [
+    "弃耕地先锋草甸",
+    "多年生草地",
+    "灌丛",
+    "先锋乔木林",
+    "成熟阔叶林"
+  ]
+}

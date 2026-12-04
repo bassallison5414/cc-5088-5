@@ -1,0 +1,1982 @@
+{
+  "scenario": "S8 旧地图保留范围判决",
+  "engine": "ordered",
+  "seed": 240,
+  "years": 3,
+  "final": [
+    {
+      "stage": 1,
+      "stage_name": "多年生草地",
+      "color": "#8fbf5f",
+      "cover": 1.0,
+      "soil": 40.0,
+      "soil_margin": -5.0,
+      "fallow": false,
+      "years_undisturbed": 3,
+      "established": [
+        "forb",
+        "grass"
+      ],
+      "seedbank": {
+        "forb": 25,
+        "grass": 15
+      },
+      "last_disturb": null
+    },
+    {
+      "stage": 0,
+      "stage_name": "弃耕地先锋草甸",
+      "color": "#d9c26a",
+      "cover": 1.0,
+      "soil": 40.0,
+      "soil_margin": 15.0,
+      "fallow": false,
+      "years_undisturbed": 3,
+      "established": [
+        "forb"
+      ],
+      "seedbank": {
+        "forb": 33,
+        "grass": 15
+      },
+      "last_disturb": null
+    },
+    {
+      "stage": 1,
+      "stage_name": "多年生草地",
+      "color": "#8fbf5f",
+      "cover": 1.0,
+      "soil": 40.0,
+      "soil_margin": -5.0,
+      "fallow": false,
+      "years_undisturbed": 3,
+      "established": [
+        "forb",
+        "grass"
+      ],
+      "seedbank": {
+        "forb": 38,
+        "grass": 15
+      },
+      "last_disturb": null
+    },
+    {
+      "stage": 0,
+      "stage_name": "弃耕地先锋草甸",
+      "color": "#d9c26a",
+      "cover": 1.0,
+      "soil": 40.0,
+      "soil_margin": 15.0,
+      "fallow": false,
+      "years_undisturbed": 3,
+      "established": [
+        "forb"
+      ],
+      "seedbank": {
+        "forb": 26,
+        "grass": 7
+      },
+      "last_disturb": null
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1,
+      "phases": {
+        "春萌发": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.819,
+            "soil": 28.0,
+            "soil_margin": 3.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 12,
+              "grass": 8
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.481,
+            "soil": 28.0,
+            "soil_margin": 3.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 3
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.706,
+            "soil": 28.0,
+            "soil_margin": 3.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 10,
+              "grass": 11
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.425,
+            "soil": 28.0,
+            "soil_margin": 3.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 4
+            },
+            "last_disturb": null
+          }
+        ],
+        "夏季生长": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.939,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 12,
+              "grass": 8
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.601,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 3
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.826,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 10,
+              "grass": 11
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.545,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 4
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟前": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.939,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 12,
+              "grass": 8
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.601,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 3
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.826,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 10,
+              "grass": 11
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.545,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 4
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.939,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 38,
+              "grass": 8
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.601,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 31
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.826,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 42,
+              "grass": 11
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.545,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 24
+            },
+            "last_disturb": null
+          }
+        ],
+        "秋末结算": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.939,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 38,
+              "grass": 8
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.601,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 31
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.826,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 42,
+              "grass": 11
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.545,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 24
+            },
+            "last_disturb": null
+          }
+        ],
+        "冬季休眠": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.939,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 32,
+              "grass": 6
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.601,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 26
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.826,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 36,
+              "grass": 9
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.545,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 20
+            },
+            "last_disturb": null
+          }
+        ]
+      },
+      "events": [
+        {
+          "year": 1,
+          "phase": "春萌发",
+          "pid": 0,
+          "type": "germination",
+          "emerged": {
+            "forb": 13,
+            "grass": 12
+          }
+        },
+        {
+          "year": 1,
+          "phase": "春萌发",
+          "pid": 1,
+          "type": "germination",
+          "emerged": {
+            "forb": 7
+          }
+        },
+        {
+          "year": 1,
+          "phase": "春萌发",
+          "pid": 2,
+          "type": "germination",
+          "emerged": {
+            "forb": 12,
+            "grass": 7
+          }
+        },
+        {
+          "year": 1,
+          "phase": "春萌发",
+          "pid": 3,
+          "type": "germination",
+          "emerged": {
+            "forb": 4
+          }
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟",
+          "pid": 0,
+          "type": "seed_rain",
+          "added": {
+            "forb": 26
+          }
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟",
+          "pid": 1,
+          "type": "seed_rain",
+          "added": {
+            "forb": 28
+          }
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟",
+          "pid": 2,
+          "type": "seed_rain",
+          "added": {
+            "forb": 32
+          }
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟",
+          "pid": 3,
+          "type": "seed_rain",
+          "added": {
+            "forb": 20
+          }
+        }
+      ]
+    },
+    {
+      "year": 2,
+      "phases": {
+        "春萌发": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 17,
+              "grass": 3
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.901,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 10
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 16,
+              "grass": 3
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.714,
+            "soil": 32.0,
+            "soil_margin": 7.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 11
+            },
+            "last_disturb": null
+          }
+        ],
+        "夏季生长": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 17,
+              "grass": 3
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 10
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 16,
+              "grass": 3
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.834,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 11
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟前": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 17,
+              "grass": 3
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 10
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 16,
+              "grass": 3
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.834,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 11
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 44,
+              "grass": 3
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 46
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 52,
+              "grass": 3
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.834,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 35
+            },
+            "last_disturb": null
+          }
+        ],
+        "秋末结算": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": -9.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 44,
+              "grass": 3
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 46
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": -9.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 52,
+              "grass": 3
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.834,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 35
+            },
+            "last_disturb": null
+          }
+        ],
+        "冬季休眠": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": -9.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 37,
+              "grass": 2
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 39
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": -9.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 44,
+              "grass": 2
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.834,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 30
+            },
+            "last_disturb": null
+          }
+        ]
+      },
+      "events": [
+        {
+          "year": 2,
+          "phase": "春萌发",
+          "pid": 0,
+          "type": "germination",
+          "emerged": {
+            "forb": 15,
+            "grass": 3
+          }
+        },
+        {
+          "year": 2,
+          "phase": "春萌发",
+          "pid": 1,
+          "type": "germination",
+          "emerged": {
+            "forb": 16
+          }
+        },
+        {
+          "year": 2,
+          "phase": "春萌发",
+          "pid": 2,
+          "type": "germination",
+          "emerged": {
+            "forb": 20,
+            "grass": 6
+          }
+        },
+        {
+          "year": 2,
+          "phase": "春萌发",
+          "pid": 3,
+          "type": "germination",
+          "emerged": {
+            "forb": 9
+          }
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟",
+          "pid": 0,
+          "type": "seed_rain",
+          "added": {
+            "forb": 27
+          }
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟",
+          "pid": 1,
+          "type": "seed_rain",
+          "added": {
+            "forb": 36
+          }
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟",
+          "pid": 2,
+          "type": "seed_rain",
+          "added": {
+            "forb": 36
+          }
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟",
+          "pid": 3,
+          "type": "seed_rain",
+          "added": {
+            "forb": 24
+          }
+        },
+        {
+          "year": 2,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion",
+          "detail": "晋级 → 多年生草地（土壤余量 -9.0）"
+        },
+        {
+          "year": 2,
+          "phase": "秋末结算",
+          "pid": 2,
+          "type": "promotion",
+          "detail": "晋级 → 多年生草地（土壤余量 -9.0）"
+        }
+      ]
+    },
+    {
+      "year": 3,
+      "phases": {
+        "春萌发": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": -9.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 21
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 21
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": -9.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 27,
+              "grass": 1
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 36.0,
+            "soil_margin": 11.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 13
+            },
+            "last_disturb": null
+          }
+        ],
+        "夏季生长": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": -5.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 21
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": 15.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 21
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": -5.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 27,
+              "grass": 1
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": 15.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 13
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟前": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": -5.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 21
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": 15.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 21
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": -5.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 27,
+              "grass": 1
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": 15.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 13
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": -5.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 30,
+              "grass": 18
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": 15.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 39,
+              "grass": 18
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": -5.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 45,
+              "grass": 19
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": 15.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 31,
+              "grass": 9
+            },
+            "last_disturb": null
+          }
+        ],
+        "秋末结算": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": -5.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 30,
+              "grass": 18
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": 15.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 39,
+              "grass": 18
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": -5.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 45,
+              "grass": 19
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": 15.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 31,
+              "grass": 9
+            },
+            "last_disturb": null
+          }
+        ],
+        "冬季休眠": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": -5.0,
+            "fallow": false,
+            "years_undisturbed": 3,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 25,
+              "grass": 15
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": 15.0,
+            "fallow": false,
+            "years_undisturbed": 3,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 33,
+              "grass": 15
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": -5.0,
+            "fallow": false,
+            "years_undisturbed": 3,
+            "established": [
+              "forb",
+              "grass"
+            ],
+            "seedbank": {
+              "forb": 38,
+              "grass": 15
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 1.0,
+            "soil": 40.0,
+            "soil_margin": 15.0,
+            "fallow": false,
+            "years_undisturbed": 3,
+            "established": [
+              "forb"
+            ],
+            "seedbank": {
+              "forb": 26,
+              "grass": 7
+            },
+            "last_disturb": null
+          }
+        ]
+      },
+      "events": [
+        {
+          "year": 3,
+          "phase": "春萌发",
+          "pid": 0,
+          "type": "germination",
+          "emerged": {
+            "forb": 16,
+            "grass": 2
+          }
+        },
+        {
+          "year": 3,
+          "phase": "春萌发",
+          "pid": 1,
+          "type": "germination",
+          "emerged": {
+            "forb": 18
+          }
+        },
+        {
+          "year": 3,
+          "phase": "春萌发",
+          "pid": 2,
+          "type": "germination",
+          "emerged": {
+            "forb": 17,
+            "grass": 1
+          }
+        },
+        {
+          "year": 3,
+          "phase": "春萌发",
+          "pid": 3,
+          "type": "germination",
+          "emerged": {
+            "forb": 17
+          }
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟",
+          "pid": 0,
+          "type": "seed_rain",
+          "added": {
+            "grass": 18,
+            "forb": 9
+          }
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟",
+          "pid": 1,
+          "type": "seed_rain",
+          "added": {
+            "forb": 18,
+            "grass": 18
+          }
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟",
+          "pid": 2,
+          "type": "seed_rain",
+          "added": {
+            "grass": 18,
+            "forb": 18
+          }
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟",
+          "pid": 3,
+          "type": "seed_rain",
+          "added": {
+            "forb": 18,
+            "grass": 9
+          }
+        }
+      ]
+    }
+  ],
+  "log": [
+    {
+      "year": 1,
+      "phase": "春萌发",
+      "pid": 0,
+      "type": "germination",
+      "emerged": {
+        "forb": 13,
+        "grass": 12
+      }
+    },
+    {
+      "year": 1,
+      "phase": "春萌发",
+      "pid": 1,
+      "type": "germination",
+      "emerged": {
+        "forb": 7
+      }
+    },
+    {
+      "year": 1,
+      "phase": "春萌发",
+      "pid": 2,
+      "type": "germination",
+      "emerged": {
+        "forb": 12,
+        "grass": 7
+      }
+    },
+    {
+      "year": 1,
+      "phase": "春萌发",
+      "pid": 3,
+      "type": "germination",
+      "emerged": {
+        "forb": 4
+      }
+    },
+    {
+      "year": 1,
+      "phase": "种子成熟",
+      "pid": 0,
+      "type": "seed_rain",
+      "added": {
+        "forb": 26
+      }
+    },
+    {
+      "year": 1,
+      "phase": "种子成熟",
+      "pid": 1,
+      "type": "seed_rain",
+      "added": {
+        "forb": 28
+      }
+    },
+    {
+      "year": 1,
+      "phase": "种子成熟",
+      "pid": 2,
+      "type": "seed_rain",
+      "added": {
+        "forb": 32
+      }
+    },
+    {
+      "year": 1,
+      "phase": "种子成熟",
+      "pid": 3,
+      "type": "seed_rain",
+      "added": {
+        "forb": 20
+      }
+    },
+    {
+      "year": 2,
+      "phase": "春萌发",
+      "pid": 0,
+      "type": "germination",
+      "emerged": {
+        "forb": 15,
+        "grass": 3
+      }
+    },
+    {
+      "year": 2,
+      "phase": "春萌发",
+      "pid": 1,
+      "type": "germination",
+      "emerged": {
+        "forb": 16
+      }
+    },
+    {
+      "year": 2,
+      "phase": "春萌发",
+      "pid": 2,
+      "type": "germination",
+      "emerged": {
+        "forb": 20,
+        "grass": 6
+      }
+    },
+    {
+      "year": 2,
+      "phase": "春萌发",
+      "pid": 3,
+      "type": "germination",
+      "emerged": {
+        "forb": 9
+      }
+    },
+    {
+      "year": 2,
+      "phase": "种子成熟",
+      "pid": 0,
+      "type": "seed_rain",
+      "added": {
+        "forb": 27
+      }
+    },
+    {
+      "year": 2,
+      "phase": "种子成熟",
+      "pid": 1,
+      "type": "seed_rain",
+      "added": {
+        "forb": 36
+      }
+    },
+    {
+      "year": 2,
+      "phase": "种子成熟",
+      "pid": 2,
+      "type": "seed_rain",
+      "added": {
+        "forb": 36
+      }
+    },
+    {
+      "year": 2,
+      "phase": "种子成熟",
+      "pid": 3,
+      "type": "seed_rain",
+      "added": {
+        "forb": 24
+      }
+    },
+    {
+      "year": 2,
+      "phase": "秋末结算",
+      "pid": 0,
+      "type": "promotion",
+      "detail": "晋级 → 多年生草地（土壤余量 -9.0）"
+    },
+    {
+      "year": 2,
+      "phase": "秋末结算",
+      "pid": 2,
+      "type": "promotion",
+      "detail": "晋级 → 多年生草地（土壤余量 -9.0）"
+    },
+    {
+      "year": 3,
+      "phase": "春萌发",
+      "pid": 0,
+      "type": "germination",
+      "emerged": {
+        "forb": 16,
+        "grass": 2
+      }
+    },
+    {
+      "year": 3,
+      "phase": "春萌发",
+      "pid": 1,
+      "type": "germination",
+      "emerged": {
+        "forb": 18
+      }
+    },
+    {
+      "year": 3,
+      "phase": "春萌发",
+      "pid": 2,
+      "type": "germination",
+      "emerged": {
+        "forb": 17,
+        "grass": 1
+      }
+    },
+    {
+      "year": 3,
+      "phase": "春萌发",
+      "pid": 3,
+      "type": "germination",
+      "emerged": {
+        "forb": 17
+      }
+    },
+    {
+      "year": 3,
+      "phase": "种子成熟",
+      "pid": 0,
+      "type": "seed_rain",
+      "added": {
+        "grass": 18,
+        "forb": 9
+      }
+    },
+    {
+      "year": 3,
+      "phase": "种子成熟",
+      "pid": 1,
+      "type": "seed_rain",
+      "added": {
+        "forb": 18,
+        "grass": 18
+      }
+    },
+    {
+      "year": 3,
+      "phase": "种子成熟",
+      "pid": 2,
+      "type": "seed_rain",
+      "added": {
+        "grass": 18,
+        "forb": 18
+      }
+    },
+    {
+      "year": 3,
+      "phase": "种子成熟",
+      "pid": 3,
+      "type": "seed_rain",
+      "added": {
+        "forb": 18,
+        "grass": 9
+      }
+    }
+  ],
+  "stage_colors": [
+    "#d9c26a",
+    "#8fbf5f",
+    "#4f9a41",
+    "#2f6b3a",
+    "#163f24"
+  ],
+  "stage_names": [
+    "弃耕地先锋草甸",
+    "多年生草地",
+    "灌丛",
+    "先锋乔木林",
+    "成熟阔叶林"
+  ],
+  "map_decisions": [
+    {
+      "pid": 0,
+      "map_range": [
+        0,
+        1
+      ],
+      "observed_stage_year2": 1,
+      "observed_name": "多年生草地",
+      "verdict": "保留旧地图范围",
+      "final_stage": 1
+    },
+    {
+      "pid": 1,
+      "map_range": [
+        1,
+        2
+      ],
+      "observed_stage_year2": 0,
+      "observed_name": "弃耕地先锋草甸",
+      "verdict": "推翻旧地图，按真实出苗改判",
+      "final_stage": 0
+    },
+    {
+      "pid": 2,
+      "map_range": [
+        0,
+        0
+      ],
+      "observed_stage_year2": 1,
+      "observed_name": "多年生草地",
+      "verdict": "推翻旧地图，按真实出苗改判",
+      "final_stage": 1
+    },
+    {
+      "pid": 3,
+      "map_range": [
+        0,
+        2
+      ],
+      "observed_stage_year2": 0,
+      "observed_name": "弃耕地先锋草甸",
+      "verdict": "保留旧地图范围",
+      "final_stage": 0
+    }
+  ]
+}

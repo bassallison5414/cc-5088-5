@@ -1,0 +1,93 @@
+{
+  "name": "S5 同年两次短期扰动",
+  "seed": 808,
+  "years": 3,
+  "dispersal_radius": 0,
+  "plots": [
+    {
+      "pid": 0,
+      "stage": 0,
+      "cover": 0.7,
+      "soil": 70.0,
+      "seedbank": {
+        "forb": 8,
+        "grass": 6
+      },
+      "established": [
+        "forb",
+        "grass"
+      ]
+    },
+    {
+      "pid": 1,
+      "stage": 0,
+      "cover": 0.7,
+      "soil": 70.0,
+      "seedbank": {
+        "forb": 8,
+        "grass": 6
+      },
+      "established": [
+        "forb",
+        "grass"
+      ]
+    },
+    {
+      "pid": 2,
+      "stage": 0,
+      "cover": 0.7,
+      "soil": 70.0,
+      "seedbank": {
+        "forb": 8,
+        "grass": 6
+      },
+      "established": [
+        "forb",
+        "grass"
+      ]
+    },
+    {
+      "pid": 3,
+      "stage": 0,
+      "cover": 0.7,
+      "soil": 70.0,
+      "seedbank": {
+        "forb": 8,
+        "grass": 6
+      },
+      "established": [
+        "forb",
+        "grass"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "year": 1,
+      "kind": "disturbance",
+      "when": "pre_seed",
+      "order": 1,
+      "plots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "intensity": 0.4
+    },
+    {
+      "year": 1,
+      "kind": "disturbance",
+      "when": "post_seed",
+      "order": 2,
+      "plots": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "intensity": 0.4
+    }
+  ],
+  "engine": "ordered"
+}

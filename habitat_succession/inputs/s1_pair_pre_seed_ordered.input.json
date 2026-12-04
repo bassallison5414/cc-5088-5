@@ -1,0 +1,101 @@
+{
+  "name": "S1A 成对弃耕地·种子成熟前扰动",
+  "seed": 20261204,
+  "years": 4,
+  "dispersal_radius": 0,
+  "plots": [
+    {
+      "pid": 0,
+      "stage": 0,
+      "cover": 0.45,
+      "soil": 28.0,
+      "seedbank": {
+        "forb": 8,
+        "grass": 2
+      },
+      "dormant_until": {
+        "grass": 2
+      }
+    },
+    {
+      "pid": 1,
+      "stage": 0,
+      "cover": 0.45,
+      "soil": 28.0,
+      "seedbank": {
+        "forb": 8,
+        "grass": 2
+      },
+      "dormant_until": {
+        "grass": 2
+      }
+    },
+    {
+      "pid": 2,
+      "stage": 0,
+      "cover": 0.45,
+      "soil": 28.0,
+      "seedbank": {
+        "forb": 8,
+        "grass": 2
+      },
+      "dormant_until": {
+        "grass": 2
+      }
+    },
+    {
+      "pid": 3,
+      "stage": 0,
+      "cover": 0.45,
+      "soil": 28.0,
+      "seedbank": {
+        "forb": 8,
+        "grass": 2
+      },
+      "dormant_until": {
+        "grass": 2
+      }
+    },
+    {
+      "pid": 4,
+      "stage": 0,
+      "cover": 0.45,
+      "soil": 28.0,
+      "seedbank": {
+        "forb": 8,
+        "grass": 2
+      },
+      "dormant_until": {
+        "grass": 2
+      }
+    },
+    {
+      "pid": 5,
+      "stage": 0,
+      "cover": 0.45,
+      "soil": 28.0,
+      "seedbank": {
+        "forb": 8,
+        "grass": 2
+      },
+      "dormant_until": {
+        "grass": 2
+      }
+    }
+  ],
+  "events": [
+    {
+      "year": 1,
+      "kind": "disturbance",
+      "when": "pre_seed",
+      "order": 1,
+      "plots": [
+        0,
+        1,
+        2
+      ],
+      "intensity": 1.0
+    }
+  ],
+  "engine": "ordered"
+}

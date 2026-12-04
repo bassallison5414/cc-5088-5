@@ -1,0 +1,63 @@
+{
+  "name": "S6A 短间隔扰动（每年一次）",
+  "seed": 303,
+  "years": 4,
+  "dispersal_radius": 0,
+  "plots": [
+    {
+      "pid": 0,
+      "stage": 0,
+      "cover": 0.35,
+      "soil": 22.0,
+      "seedbank": {
+        "forb": 20,
+        "grass": 6
+      }
+    },
+    {
+      "pid": 1,
+      "stage": 0,
+      "cover": 0.32,
+      "soil": 21.0,
+      "seedbank": {
+        "forb": 18
+      }
+    }
+  ],
+  "events": [
+    {
+      "year": 1,
+      "kind": "disturbance",
+      "when": "pre_seed",
+      "order": 1,
+      "plots": [
+        0,
+        1
+      ],
+      "intensity": 0.5
+    },
+    {
+      "year": 2,
+      "kind": "disturbance",
+      "when": "pre_seed",
+      "order": 1,
+      "plots": [
+        0,
+        1
+      ],
+      "intensity": 0.5
+    },
+    {
+      "year": 3,
+      "kind": "disturbance",
+      "when": "pre_seed",
+      "order": 1,
+      "plots": [
+        0,
+        1
+      ],
+      "intensity": 0.5
+    }
+  ],
+  "engine": "ordered"
+}

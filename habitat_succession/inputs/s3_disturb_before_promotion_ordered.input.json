@@ -1,0 +1,66 @@
+{
+  "name": "S3A 虚构扰动在晋级之前",
+  "seed": 901,
+  "years": 4,
+  "dispersal_radius": 0,
+  "plots": [
+    {
+      "pid": 0,
+      "stage": 0,
+      "cover": 0.6,
+      "soil": 60.0,
+      "seedbank": {
+        "forb": 6,
+        "grass": 4,
+        "shrub": 3
+      },
+      "years_undisturbed": 2,
+      "established": [
+        "forb",
+        "grass",
+        "shrub"
+      ]
+    },
+    {
+      "pid": 1,
+      "stage": 0,
+      "cover": 0.6,
+      "soil": 60.0,
+      "seedbank": {
+        "forb": 6,
+        "grass": 4,
+        "shrub": 3
+      },
+      "years_undisturbed": 2,
+      "established": [
+        "forb",
+        "grass",
+        "shrub"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "year": 1,
+      "kind": "disturbance",
+      "when": "post_seed",
+      "order": 1,
+      "plots": [
+        0,
+        1
+      ],
+      "intensity": 0.5
+    },
+    {
+      "year": 2,
+      "kind": "promotion",
+      "when": "post_seed",
+      "order": 2,
+      "plots": [
+        0,
+        1
+      ]
+    }
+  ],
+  "engine": "ordered"
+}

@@ -1,0 +1,50 @@
+{
+  "name": "S7 迷你样带·逐季回看",
+  "seed": 11,
+  "years": 2,
+  "dispersal_radius": 1,
+  "plots": [
+    {
+      "pid": 0,
+      "stage": 0,
+      "cover": 0.35,
+      "soil": 22.0,
+      "seedbank": {
+        "forb": 20,
+        "grass": 6
+      }
+    },
+    {
+      "pid": 1,
+      "stage": 0,
+      "cover": 0.32,
+      "soil": 21.0,
+      "seedbank": {
+        "forb": 18
+      }
+    },
+    {
+      "pid": 2,
+      "stage": 0,
+      "cover": 0.3,
+      "soil": 20.0,
+      "seedbank": {
+        "forb": 16,
+        "grass": 4
+      }
+    }
+  ],
+  "events": [
+    {
+      "year": 1,
+      "kind": "disturbance",
+      "when": "pre_seed",
+      "order": 1,
+      "plots": [
+        1
+      ],
+      "intensity": 0.7
+    }
+  ],
+  "engine": "ordered"
+}

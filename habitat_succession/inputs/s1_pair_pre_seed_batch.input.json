@@ -1,0 +1,92 @@
+{
+  "name": "S1A 成对弃耕地·种子成熟前扰动",
+  "seed": 20261204,
+  "years": 3,
+  "dispersal_radius": 1,
+  "plots": [
+    {
+      "pid": 0,
+      "stage": 0,
+      "cover": 0.35,
+      "soil": 22.0,
+      "seedbank": {
+        "forb": 20,
+        "grass": 6
+      }
+    },
+    {
+      "pid": 1,
+      "stage": 0,
+      "cover": 0.32,
+      "soil": 21.0,
+      "seedbank": {
+        "forb": 18
+      }
+    },
+    {
+      "pid": 2,
+      "stage": 0,
+      "cover": 0.3,
+      "soil": 20.0,
+      "seedbank": {
+        "forb": 16,
+        "grass": 4
+      }
+    },
+    {
+      "pid": 3,
+      "stage": 0,
+      "cover": 0.34,
+      "soil": 23.0,
+      "seedbank": {
+        "forb": 19
+      }
+    },
+    {
+      "pid": 4,
+      "stage": 0,
+      "cover": 0.31,
+      "soil": 19.0,
+      "seedbank": {
+        "forb": 15,
+        "grass": 5
+      }
+    },
+    {
+      "pid": 5,
+      "stage": 0,
+      "cover": 0.33,
+      "soil": 22.0,
+      "seedbank": {
+        "forb": 17
+      }
+    }
+  ],
+  "events": [
+    {
+      "year": 1,
+      "kind": "disturbance",
+      "when": "pre_seed",
+      "order": 1,
+      "plots": [
+        0,
+        1,
+        2
+      ],
+      "intensity": 0.55
+    },
+    {
+      "year": 2,
+      "kind": "disturbance",
+      "when": "pre_seed",
+      "order": 1,
+      "plots": [
+        0,
+        1,
+        2
+      ],
+      "intensity": 0.45
+    }
+  ],
+  "engine": "batch"
+}

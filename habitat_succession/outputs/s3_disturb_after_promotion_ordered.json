@@ -1,0 +1,1540 @@
+{
+  "scenario": "S3B 虚构扰动在晋级之后",
+  "engine": "ordered",
+  "seed": 901,
+  "years": 4,
+  "final": [
+    {
+      "stage": 2,
+      "stage_name": "灌丛",
+      "color": "#4f9a41",
+      "cover": 1.0,
+      "soil": 67.0,
+      "soil_margin": 2.0,
+      "fallow": false,
+      "years_undisturbed": 3,
+      "established": [
+        "forb",
+        "grass",
+        "shrub"
+      ],
+      "seedbank": {
+        "grass": 21
+      },
+      "last_disturb": null
+    },
+    {
+      "stage": 2,
+      "stage_name": "灌丛",
+      "color": "#4f9a41",
+      "cover": 1.0,
+      "soil": 67.0,
+      "soil_margin": 2.0,
+      "fallow": false,
+      "years_undisturbed": 3,
+      "established": [
+        "forb",
+        "grass",
+        "shrub"
+      ],
+      "seedbank": {
+        "grass": 23
+      },
+      "last_disturb": null
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1,
+      "phases": {
+        "春萌发": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.712,
+            "soil": 60.0,
+            "soil_margin": 35.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 2,
+              "grass": 3,
+              "shrub": 2
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.75,
+            "soil": 60.0,
+            "soil_margin": 35.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 2,
+              "grass": 1,
+              "shrub": 2
+            },
+            "last_disturb": null
+          }
+        ],
+        "夏季生长": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.832,
+            "soil": 64.0,
+            "soil_margin": 39.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 2,
+              "grass": 3,
+              "shrub": 2
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.87,
+            "soil": 64.0,
+            "soil_margin": 39.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 2,
+              "grass": 1,
+              "shrub": 2
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟前": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.832,
+            "soil": 64.0,
+            "soil_margin": 39.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 2,
+              "grass": 3,
+              "shrub": 2
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.87,
+            "soil": 64.0,
+            "soil_margin": 39.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 2,
+              "grass": 1,
+              "shrub": 2
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟": [
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.832,
+            "soil": 64.0,
+            "soil_margin": 39.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 18,
+              "grass": 3,
+              "shrub": 2
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 0,
+            "stage_name": "弃耕地先锋草甸",
+            "color": "#d9c26a",
+            "cover": 0.87,
+            "soil": 64.0,
+            "soil_margin": 39.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 19,
+              "grass": 1,
+              "shrub": 2
+            },
+            "last_disturb": null
+          }
+        ],
+        "秋末结算": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.416,
+            "soil": 55.0,
+            "soil_margin": 10.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 14,
+              "grass": 3,
+              "shrub": 2
+            },
+            "last_disturb": "post_seed"
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.435,
+            "soil": 55.0,
+            "soil_margin": 10.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 15,
+              "grass": 1,
+              "shrub": 2
+            },
+            "last_disturb": "post_seed"
+          }
+        ],
+        "冬季休眠": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.416,
+            "soil": 55.0,
+            "soil_margin": 10.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 12,
+              "grass": 2,
+              "shrub": 1
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.435,
+            "soil": 55.0,
+            "soil_margin": 10.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 12,
+              "shrub": 1
+            },
+            "last_disturb": null
+          }
+        ]
+      },
+      "events": [
+        {
+          "year": 1,
+          "phase": "春萌发",
+          "pid": 0,
+          "type": "germination",
+          "emerged": {
+            "forb": 4,
+            "grass": 1,
+            "shrub": 1
+          }
+        },
+        {
+          "year": 1,
+          "phase": "春萌发",
+          "pid": 1,
+          "type": "germination",
+          "emerged": {
+            "forb": 4,
+            "grass": 3,
+            "shrub": 1
+          }
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟",
+          "pid": 0,
+          "type": "seed_rain",
+          "added": {
+            "forb": 16
+          }
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟",
+          "pid": 1,
+          "type": "seed_rain",
+          "added": {
+            "forb": 17
+          }
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 0,
+          "type": "promotion",
+          "detail": "事件晋级 → 多年生草地（土壤余量 +19.0）"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 1,
+          "type": "promotion",
+          "detail": "事件晋级 → 多年生草地（土壤余量 +19.0）"
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 0,
+          "type": "disturbance",
+          "effect": {
+            "applied": true,
+            "timing": "post_seed",
+            "intensity": 0.5,
+            "cover_loss": 0.4162,
+            "soil_loss": 9.0,
+            "seeds_removed": 4
+          },
+          "before": [
+            1,
+            64.0,
+            0.832
+          ],
+          "soil_margin_after": 10.0
+        },
+        {
+          "year": 1,
+          "phase": "种子成熟后",
+          "pid": 1,
+          "type": "disturbance",
+          "effect": {
+            "applied": true,
+            "timing": "post_seed",
+            "intensity": 0.5,
+            "cover_loss": 0.435,
+            "soil_loss": 9.0,
+            "seeds_removed": 4
+          },
+          "before": [
+            1,
+            64.0,
+            0.87
+          ],
+          "soil_margin_after": 10.0
+        }
+      ]
+    },
+    {
+      "year": 2,
+      "phases": {
+        "春萌发": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.51,
+            "soil": 55.0,
+            "soil_margin": 10.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 8,
+              "grass": 2
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.51,
+            "soil": 55.0,
+            "soil_margin": 10.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 8,
+              "shrub": 1
+            },
+            "last_disturb": null
+          }
+        ],
+        "夏季生长": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.63,
+            "soil": 59.0,
+            "soil_margin": 14.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 8,
+              "grass": 2
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.63,
+            "soil": 59.0,
+            "soil_margin": 14.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 8,
+              "shrub": 1
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟前": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.63,
+            "soil": 59.0,
+            "soil_margin": 14.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 8,
+              "grass": 2
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.63,
+            "soil": 59.0,
+            "soil_margin": 14.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 8,
+              "shrub": 1
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.63,
+            "soil": 59.0,
+            "soil_margin": 14.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 8,
+              "grass": 16
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.63,
+            "soil": 59.0,
+            "soil_margin": 14.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 8,
+              "shrub": 1,
+              "grass": 14
+            },
+            "last_disturb": null
+          }
+        ],
+        "秋末结算": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.63,
+            "soil": 59.0,
+            "soil_margin": 14.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 8,
+              "grass": 16
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.63,
+            "soil": 59.0,
+            "soil_margin": 14.0,
+            "fallow": false,
+            "years_undisturbed": 0,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 8,
+              "shrub": 1,
+              "grass": 14
+            },
+            "last_disturb": null
+          }
+        ],
+        "冬季休眠": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.63,
+            "soil": 59.0,
+            "soil_margin": 14.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 6,
+              "grass": 13
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.63,
+            "soil": 59.0,
+            "soil_margin": 14.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 6,
+              "grass": 11
+            },
+            "last_disturb": null
+          }
+        ]
+      },
+      "events": [
+        {
+          "year": 2,
+          "phase": "春萌发",
+          "pid": 0,
+          "type": "germination",
+          "emerged": {
+            "forb": 4,
+            "shrub": 1
+          }
+        },
+        {
+          "year": 2,
+          "phase": "春萌发",
+          "pid": 1,
+          "type": "germination",
+          "emerged": {
+            "forb": 4
+          }
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟",
+          "pid": 0,
+          "type": "seed_rain",
+          "added": {
+            "grass": 14
+          }
+        },
+        {
+          "year": 2,
+          "phase": "种子成熟",
+          "pid": 1,
+          "type": "seed_rain",
+          "added": {
+            "grass": 14
+          }
+        }
+      ]
+    },
+    {
+      "year": 3,
+      "phases": {
+        "春萌发": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.836,
+            "soil": 59.0,
+            "soil_margin": 14.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "grass": 8
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.742,
+            "soil": 59.0,
+            "soil_margin": 14.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 4,
+              "grass": 7
+            },
+            "last_disturb": null
+          }
+        ],
+        "夏季生长": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.956,
+            "soil": 63.0,
+            "soil_margin": 18.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "grass": 8
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.862,
+            "soil": 63.0,
+            "soil_margin": 18.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 4,
+              "grass": 7
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟前": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.956,
+            "soil": 63.0,
+            "soil_margin": 18.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "grass": 8
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.862,
+            "soil": 63.0,
+            "soil_margin": 18.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 4,
+              "grass": 7
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.956,
+            "soil": 63.0,
+            "soil_margin": 18.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "grass": 26
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.862,
+            "soil": 63.0,
+            "soil_margin": 18.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 4,
+              "grass": 24
+            },
+            "last_disturb": null
+          }
+        ],
+        "秋末结算": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.956,
+            "soil": 63.0,
+            "soil_margin": 18.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "grass": 26
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.862,
+            "soil": 63.0,
+            "soil_margin": 18.0,
+            "fallow": false,
+            "years_undisturbed": 1,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 4,
+              "grass": 24
+            },
+            "last_disturb": null
+          }
+        ],
+        "冬季休眠": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.956,
+            "soil": 63.0,
+            "soil_margin": 18.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "grass": 21
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 0.862,
+            "soil": 63.0,
+            "soil_margin": 18.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 3,
+              "grass": 20
+            },
+            "last_disturb": null
+          }
+        ]
+      },
+      "events": [
+        {
+          "year": 3,
+          "phase": "春萌发",
+          "pid": 0,
+          "type": "germination",
+          "emerged": {
+            "forb": 6,
+            "grass": 5
+          }
+        },
+        {
+          "year": 3,
+          "phase": "春萌发",
+          "pid": 1,
+          "type": "germination",
+          "emerged": {
+            "forb": 2,
+            "grass": 4
+          }
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟",
+          "pid": 0,
+          "type": "seed_rain",
+          "added": {
+            "grass": 18
+          }
+        },
+        {
+          "year": 3,
+          "phase": "种子成熟",
+          "pid": 1,
+          "type": "seed_rain",
+          "added": {
+            "grass": 17
+          }
+        }
+      ]
+    },
+    {
+      "year": 4,
+      "phases": {
+        "春萌发": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 63.0,
+            "soil_margin": 18.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "grass": 8
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 63.0,
+            "soil_margin": 18.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 1,
+              "grass": 10
+            },
+            "last_disturb": null
+          }
+        ],
+        "夏季生长": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 67.0,
+            "soil_margin": 22.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "grass": 8
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 67.0,
+            "soil_margin": 22.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 1,
+              "grass": 10
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟前": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 67.0,
+            "soil_margin": 22.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "grass": 8
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 67.0,
+            "soil_margin": 22.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 1,
+              "grass": 10
+            },
+            "last_disturb": null
+          }
+        ],
+        "种子成熟": [
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 67.0,
+            "soil_margin": 22.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "grass": 26
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 1,
+            "stage_name": "多年生草地",
+            "color": "#8fbf5f",
+            "cover": 1.0,
+            "soil": 67.0,
+            "soil_margin": 22.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 1,
+              "grass": 28
+            },
+            "last_disturb": null
+          }
+        ],
+        "秋末结算": [
+          {
+            "stage": 2,
+            "stage_name": "灌丛",
+            "color": "#4f9a41",
+            "cover": 1.0,
+            "soil": 67.0,
+            "soil_margin": 2.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "grass": 26
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 2,
+            "stage_name": "灌丛",
+            "color": "#4f9a41",
+            "cover": 1.0,
+            "soil": 67.0,
+            "soil_margin": 2.0,
+            "fallow": false,
+            "years_undisturbed": 2,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "forb": 1,
+              "grass": 28
+            },
+            "last_disturb": null
+          }
+        ],
+        "冬季休眠": [
+          {
+            "stage": 2,
+            "stage_name": "灌丛",
+            "color": "#4f9a41",
+            "cover": 1.0,
+            "soil": 67.0,
+            "soil_margin": 2.0,
+            "fallow": false,
+            "years_undisturbed": 3,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "grass": 21
+            },
+            "last_disturb": null
+          },
+          {
+            "stage": 2,
+            "stage_name": "灌丛",
+            "color": "#4f9a41",
+            "cover": 1.0,
+            "soil": 67.0,
+            "soil_margin": 2.0,
+            "fallow": false,
+            "years_undisturbed": 3,
+            "established": [
+              "forb",
+              "grass",
+              "shrub"
+            ],
+            "seedbank": {
+              "grass": 23
+            },
+            "last_disturb": null
+          }
+        ]
+      },
+      "events": [
+        {
+          "year": 4,
+          "phase": "春萌发",
+          "pid": 0,
+          "type": "germination",
+          "emerged": {
+            "grass": 13
+          }
+        },
+        {
+          "year": 4,
+          "phase": "春萌发",
+          "pid": 1,
+          "type": "germination",
+          "emerged": {
+            "forb": 2,
+            "grass": 10
+          }
+        },
+        {
+          "year": 4,
+          "phase": "种子成熟",
+          "pid": 0,
+          "type": "seed_rain",
+          "added": {
+            "grass": 18
+          }
+        },
+        {
+          "year": 4,
+          "phase": "种子成熟",
+          "pid": 1,
+          "type": "seed_rain",
+          "added": {
+            "grass": 18
+          }
+        },
+        {
+          "year": 4,
+          "phase": "秋末结算",
+          "pid": 0,
+          "type": "promotion",
+          "detail": "晋级 → 灌丛（土壤余量 +2.0）"
+        },
+        {
+          "year": 4,
+          "phase": "秋末结算",
+          "pid": 1,
+          "type": "promotion",
+          "detail": "晋级 → 灌丛（土壤余量 +2.0）"
+        }
+      ]
+    }
+  ],
+  "log": [
+    {
+      "year": 1,
+      "phase": "春萌发",
+      "pid": 0,
+      "type": "germination",
+      "emerged": {
+        "forb": 4,
+        "grass": 1,
+        "shrub": 1
+      }
+    },
+    {
+      "year": 1,
+      "phase": "春萌发",
+      "pid": 1,
+      "type": "germination",
+      "emerged": {
+        "forb": 4,
+        "grass": 3,
+        "shrub": 1
+      }
+    },
+    {
+      "year": 1,
+      "phase": "种子成熟",
+      "pid": 0,
+      "type": "seed_rain",
+      "added": {
+        "forb": 16
+      }
+    },
+    {
+      "year": 1,
+      "phase": "种子成熟",
+      "pid": 1,
+      "type": "seed_rain",
+      "added": {
+        "forb": 17
+      }
+    },
+    {
+      "year": 1,
+      "phase": "种子成熟后",
+      "pid": 0,
+      "type": "promotion",
+      "detail": "事件晋级 → 多年生草地（土壤余量 +19.0）"
+    },
+    {
+      "year": 1,
+      "phase": "种子成熟后",
+      "pid": 1,
+      "type": "promotion",
+      "detail": "事件晋级 → 多年生草地（土壤余量 +19.0）"
+    },
+    {
+      "year": 1,
+      "phase": "种子成熟后",
+      "pid": 0,
+      "type": "disturbance",
+      "effect": {
+        "applied": true,
+        "timing": "post_seed",
+        "intensity": 0.5,
+        "cover_loss": 0.4162,
+        "soil_loss": 9.0,
+        "seeds_removed": 4
+      },
+      "before": [
+        1,
+        64.0,
+        0.832
+      ],
+      "soil_margin_after": 10.0
+    },
+    {
+      "year": 1,
+      "phase": "种子成熟后",
+      "pid": 1,
+      "type": "disturbance",
+      "effect": {
+        "applied": true,
+        "timing": "post_seed",
+        "intensity": 0.5,
+        "cover_loss": 0.435,
+        "soil_loss": 9.0,
+        "seeds_removed": 4
+      },
+      "before": [
+        1,
+        64.0,
+        0.87
+      ],
+      "soil_margin_after": 10.0
+    },
+    {
+      "year": 2,
+      "phase": "春萌发",
+      "pid": 0,
+      "type": "germination",
+      "emerged": {
+        "forb": 4,
+        "shrub": 1
+      }
+    },
+    {
+      "year": 2,
+      "phase": "春萌发",
+      "pid": 1,
+      "type": "germination",
+      "emerged": {
+        "forb": 4
+      }
+    },
+    {
+      "year": 2,
+      "phase": "种子成熟",
+      "pid": 0,
+      "type": "seed_rain",
+      "added": {
+        "grass": 14
+      }
+    },
+    {
+      "year": 2,
+      "phase": "种子成熟",
+      "pid": 1,
+      "type": "seed_rain",
+      "added": {
+        "grass": 14
+      }
+    },
+    {
+      "year": 3,
+      "phase": "春萌发",
+      "pid": 0,
+      "type": "germination",
+      "emerged": {
+        "forb": 6,
+        "grass": 5
+      }
+    },
+    {
+      "year": 3,
+      "phase": "春萌发",
+      "pid": 1,
+      "type": "germination",
+      "emerged": {
+        "forb": 2,
+        "grass": 4
+      }
+    },
+    {
+      "year": 3,
+      "phase": "种子成熟",
+      "pid": 0,
+      "type": "seed_rain",
+      "added": {
+        "grass": 18
+      }
+    },
+    {
+      "year": 3,
+      "phase": "种子成熟",
+      "pid": 1,
+      "type": "seed_rain",
+      "added": {
+        "grass": 17
+      }
+    },
+    {
+      "year": 4,
+      "phase": "春萌发",
+      "pid": 0,
+      "type": "germination",
+      "emerged": {
+        "grass": 13
+      }
+    },
+    {
+      "year": 4,
+      "phase": "春萌发",
+      "pid": 1,
+      "type": "germination",
+      "emerged": {
+        "forb": 2,
+        "grass": 10
+      }
+    },
+    {
+      "year": 4,
+      "phase": "种子成熟",
+      "pid": 0,
+      "type": "seed_rain",
+      "added": {
+        "grass": 18
+      }
+    },
+    {
+      "year": 4,
+      "phase": "种子成熟",
+      "pid": 1,
+      "type": "seed_rain",
+      "added": {
+        "grass": 18
+      }
+    },
+    {
+      "year": 4,
+      "phase": "秋末结算",
+      "pid": 0,
+      "type": "promotion",
+      "detail": "晋级 → 灌丛（土壤余量 +2.0）"
+    },
+    {
+      "year": 4,
+      "phase": "秋末结算",
+      "pid": 1,
+      "type": "promotion",
+      "detail": "晋级 → 灌丛（土壤余量 +2.0）"
+    }
+  ],
+  "stage_colors": [
+    "#d9c26a",
+    "#8fbf5f",
+    "#4f9a41",
+    "#2f6b3a",
+    "#163f24"
+  ],
+  "stage_names": [
+    "弃耕地先锋草甸",
+    "多年生草地",
+    "灌丛",
+    "先锋乔木林",
+    "成熟阔叶林"
+  ]
+}

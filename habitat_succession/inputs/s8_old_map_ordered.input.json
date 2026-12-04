@@ -1,0 +1,57 @@
+{
+  "name": "S8 旧地图保留范围判决",
+  "seed": 240,
+  "years": 3,
+  "dispersal_radius": 1,
+  "map_adjudication": true,
+  "plots": [
+    {
+      "pid": 0,
+      "stage": 0,
+      "cover": 0.35,
+      "soil": 28.0,
+      "seedbank": {
+        "forb": 25,
+        "grass": 20
+      },
+      "map_lo": 0,
+      "map_hi": 1
+    },
+    {
+      "pid": 1,
+      "stage": 0,
+      "cover": 0.35,
+      "soil": 28.0,
+      "seedbank": {
+        "forb": 10
+      },
+      "map_lo": 1,
+      "map_hi": 2
+    },
+    {
+      "pid": 2,
+      "stage": 0,
+      "cover": 0.35,
+      "soil": 28.0,
+      "seedbank": {
+        "forb": 22,
+        "grass": 18
+      },
+      "map_lo": 0,
+      "map_hi": 0
+    },
+    {
+      "pid": 3,
+      "stage": 0,
+      "cover": 0.35,
+      "soil": 28.0,
+      "seedbank": {
+        "forb": 8
+      },
+      "map_lo": 0,
+      "map_hi": 2
+    }
+  ],
+  "events": [],
+  "engine": "ordered"
+}

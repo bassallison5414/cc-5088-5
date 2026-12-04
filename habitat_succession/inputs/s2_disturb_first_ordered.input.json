@@ -1,0 +1,79 @@
+{
+  "name": "S2A 同年先扰动后晋级",
+  "seed": 77,
+  "years": 4,
+  "dispersal_radius": 0,
+  "plots": [
+    {
+      "pid": 0,
+      "stage": 0,
+      "cover": 0.62,
+      "soil": 38.0,
+      "seedbank": {
+        "forb": 6,
+        "grass": 4
+      },
+      "years_undisturbed": 1,
+      "established": [
+        "forb",
+        "grass"
+      ]
+    },
+    {
+      "pid": 1,
+      "stage": 0,
+      "cover": 0.62,
+      "soil": 38.0,
+      "seedbank": {
+        "forb": 6,
+        "grass": 4
+      },
+      "years_undisturbed": 1,
+      "established": [
+        "forb",
+        "grass"
+      ]
+    },
+    {
+      "pid": 2,
+      "stage": 0,
+      "cover": 0.62,
+      "soil": 38.0,
+      "seedbank": {
+        "forb": 6,
+        "grass": 4
+      },
+      "years_undisturbed": 1,
+      "established": [
+        "forb",
+        "grass"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "year": 1,
+      "kind": "disturbance",
+      "when": "post_seed",
+      "order": 1,
+      "plots": [
+        0,
+        1,
+        2
+      ],
+      "intensity": 1.0
+    },
+    {
+      "year": 1,
+      "kind": "promotion",
+      "when": "post_seed",
+      "order": 2,
+      "plots": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "engine": "ordered"
+}
